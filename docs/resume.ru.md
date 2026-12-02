@@ -16,151 +16,159 @@ Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы о
 
 ### Xnata — мульти-тенантная commerce/content-платформа (свой продукт)
 
-*[Xnata, tea.community и tea.express](./projects.ru.md#personal-projects)*
+*SaaS для commerce- и content-витрин: доменные основатели запускают магазины, wiki и маркетплейсы без переписывания инженерии. Работает на [tea.community](https://tea.community) (чайная wiki) и [tea.express](https://tea.express) (локальный магазин в Китае с отправкой по всему миру). [Проекты](./projects.ru.md#personal-projects)*
 
 #### Founder | 2025 – наст. время
 
-Строю Xnata — мульти-тенантную SaaS-платформу для commerce и content-витрин, которая позволяет доменным основателям запускать e-commerce, wiki и marketplace-подобные проекты без переписывания инженерии. В текущем workspace подтверждён runtime-портфель из 41 проекта: 29 backend-сервисов, 3 gateway, 3 UI-поверхности и 6 workers/tools. Проектирую и делаю систему end-to-end: platform libraries, service boundaries, gRPC-контракты, gateway/BFF слой, Shopify-style theme/editor runtime, Liquid SSR, AI/MCP/search слой, operations apps, deployment и observability. Публичный сайт платформы — **xnata.com**. Уже работают витрины **tea.community** (чайная wiki) и **tea.express** (локальный магазин в Китае с отправкой по всему миру). Построил с нуля своими руками и продолжаю развивать — теперь во многом через AI-ассистированную разработку.
+Проектирую и строю платформу end-to-end в одиночку: 41 runtime-проект (29 backend-сервисов, 3 gateway, 3 UI, 6 workers/tools), от границ сервисов и gRPC-контрактов до storefront runtime, AI-доступа, operations-приложений, деплоя и observability. Построил с нуля своими руками; теперь развиваю во многом через AI-ассистированную разработку. Публичный сайт: [xnata.com](https://xnata.com).
 
 - **Оркестрация агентов и рабочие процессы:** оркеструю AI-агентов и sub-агентов разработки по всем репозиториям платформы: выполнение инструментов, сборка контекста (компактный постоянный набор, остальное по запросу), версионируемые правила и подгружаемые skills, трекер задач с отслеживаемыми планами, переживающий сжатие контекста, проверки сборки и тестов, без доказательств которых работа не считается готовой.
 - **Интеграции с инженерными системами:** подключаю агентов к GitLab, CI/CD и observability (Seq, Prometheus/Grafana) через MCP и API.
-- **Языки:** C#, TypeScript
-- **Бэкенд и API:** .NET 10, C# 14, ASP.NET Core, gRPC/Protocol Buffers, REST/BFF, GraphQL, MediatR, FluentValidation, EF Core, Dapper, RabbitMQ, SignalR, Outbox/Inbox, MCP
-- **Storefront/theme runtime:** Liquid, Shopify-style themes-as-code, StorefrontService, StorefrontGateway, `dkh-theme` CLI, Live/Draft/Backup themes, custom domains/SSL, metaobjects, app-blocks, SEO/structured data
-- **AI/search/analytics:** OpenAI, Ollama, Qdrant, RAG/embeddings, semantic retrieval, SearchService, AssistantService, EmbeddingWorker, ClickHouse
-- **Фронтенд и приложения:** Next.js 16, React 19, TypeScript 5.9, Tailwind CSS 4, DaisyUI 5, TanStack Query, React Hook Form, Zod, Orval, Lexical, Monaco, Telegram Mini App/PWA, Avalonia desktop/Android
-- **Данные и инфраструктура:** PostgreSQL, MongoDB, Redis, RabbitMQ, S3/MinIO, Keycloak/OIDC/PKCE, Docker, Cloudflare Tunnel/Workers, Serilog, OpenTelemetry, Prometheus/Grafana/Seq, GitLab CI
-- **Operations/devices:** Cart/Order/Inventory/Logistics/Delivery/Warehouse/Customs, Media/Notification/Broadcast/Telegram services, ESC/POS, ZPL, PrintAgent, Telegram.Bot/MTProto
+- **AI-доступ (MCP):** McpGateway превращает запросы AI-клиентов в gRPC-вызовы платформы под API-ключами и scopes и даёт агентам контролируемый доступ к каталогам, витринам, заказам, поиску и семантическому извлечению через тот же путь авторизации, что и у UI для людей.
+- **Поиск и извлечение:** SearchService и AssistantService поверх векторного поиска Qdrant; EmbeddingWorker с Ollama как основным путём и OpenAI как резервным; аналитика в ClickHouse.
+- **Архитектура платформы:** сервисы по bounded context на .NET 10 с общими платформенными библиотеками, gRPC-контрактами, outbox/inbox поверх RabbitMQ, Keycloak/OIDC и observability через OpenTelemetry, Prometheus/Grafana и Seq.
+- **Storefront runtime:** Shopify-style themes-as-code с Liquid SSR, темы Live/Draft/Backup, собственные домены/SSL, визуальный редактор и CLI `dkh-theme`; обе чайные витрины работают из одного бандла темы в git без форков.
+- **Operations-приложения:** сервисы корзины, заказов, склада, логистики и таможни; приложения на Avalonia (десктоп/Android) для склада, инспекции и POS со сканированием штрихкодов, чеками ESC/POS и этикетками ZPL.
+
+**Стек:** C# 14, .NET 10, gRPC, PostgreSQL, Redis, RabbitMQ, Qdrant, Ollama, OpenAI, MCP, Next.js 16, React 19, TypeScript, Keycloak, Docker, GitLab CI
 
 ---
 
 ### GZ DKH Innovation Technology
 
-*[Клиентские проекты GZ DKH](./projects.ru.md#gz-dkh)*
+*Разработка для enterprise-клиентов в IoT, e-commerce и промышленной автоматизации: платформа умных контейнеров Empire of Bloom и глобальная телеком / электронная корпорация. [Проекты](./projects.ru.md#gz-dkh)*
 
 #### Lead Forward Deployed AI Engineer | Сен 2024 – наст. время
 
-Разрабатываю и вывожу в прод AI, который приносит бизнес-результат — встроенный внутрь бизнеса, не vendor demo. Сейчас: AI-ассистенты и LLM-агенты, заземлённые на данных бизнеса через RAG (копайлоты для операций, поддержки и продаж), плюс маркетинговый слой и лидогенерация в составе e-commerce платформы — превращаю веб- и маркетинговый трафик в захваченных, оценённых и распределённых лидов.
+Вывожу в прод AI внутри бизнеса клиента: ассистенты и LLM-агенты, заземлённые на данных бизнеса через RAG, плюс маркетинговый слой и лидогенерация в e-commerce платформе Empire of Bloom.
 
-- **AI/ML:** Semantic Kernel, Azure OpenAI, RAG, Qdrant, MCP
-- **Бэкенд:** Go, C#, .NET 9, gRPC, REST API, Redis, RabbitMQ
-- **Базы данных:** PostgreSQL, TimescaleDB
+- **LLM-приложения и RAG:** AI Operations Assistant для флота контейнеров: извлечение по технической документации, журналам обслуживания и телеметрии для диагностики, с генерацией отчётов об инцидентах.
+- **Копайлоты:** ассистенты для операций, поддержки и продаж, заземлённые на собственных данных клиента.
+- **Лидогенерация:** маркетинговый модуль, который захватывает, оценивает и распределяет лидов из веб- и маркетингового трафика.
+- **Интеграция в продакшен:** ассистенты работают как сервисы внутри платформы клиента поверх gRPC/REST, Redis и RabbitMQ, на PostgreSQL и TimescaleDB.
+
+**Стек:** Semantic Kernel, Azure OpenAI, Qdrant, MCP, C#, .NET 9, Go, gRPC, PostgreSQL, TimescaleDB, Redis, RabbitMQ
 
 #### Technical Lead | Сен 2023 – Сен 2024
 
-Вёл архитектуру и команду на платформе умных контейнеров Empire of Bloom — от прошивки FreeRTOS до серверных сервисов и пайплайнов телеметрии. Выпустил Container Diagnostics Service (OTA-обновления + алертинг при критических сбоях), выстроил OTA-инфраструктуру для continuous firmware delivery, менторил команду.
+Вёл архитектуру и команду на IoT-платформе умных контейнеров Empire of Bloom — от прошивки FreeRTOS до серверных сервисов и пайплайнов телеметрии.
 
-- **Бэкенд и embedded:** C#, .NET 9, Go, FreeRTOS (C/C++), gRPC, SignalR
-- **Протоколы и DevOps:** MQTT, Modbus, RabbitMQ, Docker, Kubernetes, Prometheus, Grafana
-- **Базы данных:** PostgreSQL, TimescaleDB, Redis
+- **Техническое лидерство:** отвечал за архитектуру прошивки, бэкенда и телеметрии; менторил команду.
+- **Удалённая диагностика:** выпустил Container Diagnostics Service с OTA-обновлениями и алертингом при критических сбоях.
+- **Доставка прошивок:** выстроил OTA-инфраструктуру для continuous firmware delivery.
+- **Телеметрия:** данные устройств по MQTT и Modbus в пайплайны PostgreSQL/TimescaleDB, мониторинг в Prometheus и Grafana.
+
+**Стек:** C#, .NET 9, Go, FreeRTOS (C/C++), gRPC, SignalR, MQTT, Modbus, RabbitMQ, PostgreSQL, TimescaleDB, Redis, Docker, Kubernetes
 
 #### Senior Full-Stack Engineer | Сен 2019 – Сен 2023
 
-Embedded в клиентских командах, shipping production code. Engagement #1 (телеком / электроника): Production Line Monitor (real-time IoT-мониторинг линий), Dealer Portal (заказы, отгрузки, интеграция с ERP), Marketing Campaign Manager. С 2022 — начал платформу Empire of Bloom: мультиплатформенный eCommerce и real-time Fleet Tracking (Go).
+Работал внутри клиентских команд, выводил продакшен-системы end-to-end.
 
-- **Языки:** C#, Go, JavaScript, TypeScript
-- **Бэкенд:** .NET Core, EF Core, CQRS, DDD, gRPC, RabbitMQ, SignalR, MQTT
-- **Фронтенд:** Vue 3, Next.js, React, Chart.js, D3.js, Leaflet.js
-- **Базы данных:** PostgreSQL, TimescaleDB
+- **Production Line Monitor** (телеком / электроника, 2019–2020): real-time IoT-мониторинг производственных линий с OEE, простоями и выходом годных.
+- **Dealer Portal** (2020–2021): заказы, отслеживание отгрузок, маркетинговые материалы и интеграция с ERP.
+- **Marketing Campaign Manager** (2021–2022): планирование кампаний, сегментация аудитории и real-time отслеживание конверсий.
+- **Empire of Bloom** (с 2022): запустил платформу — мультиплатформенный eCommerce и real-time Fleet Tracking Platform на Go.
+
+**Стек:** C#, .NET Core, EF Core, Go, gRPC, RabbitMQ, SignalR, MQTT, PostgreSQL, TimescaleDB, TypeScript, Vue 3, Next.js, React
 
 ---
 
 ### Blueberry Consultants Ltd · Contract
 
-*[Remedi, GEMS](./projects.ru.md#blueberry)*
+*Британская софтверная консалтинговая компания; краткосрочный контракт параллельно основной занятости. [Проекты](./projects.ru.md#blueberry)*
 
 #### Senior Full-Stack Engineer | Дек 2019 – Фев 2020
 
-Краткосрочный UK-контракт параллельно основной занятости — full-stack разработка двух enterprise SaaS-платформ. **Remedi** (CRM для заказа медикаментов и управления домами престарелого ухода) — бэкенд-функциональность и API-интеграции. **GEMS** (высоконагруженная HR/recruitment CRM; сотни компаний-клиентов, тысячи пользователей в день) — фичи фронта и бэка, внутренняя библиотека для гибкого взаимодействия Kendo UI с БД, парсинг CV/резюме (DOC/DOCX, PDF), GDPR-функциональность и интеграции со сторонними БД / Web API / поиском адресов.
+Full-stack разработка двух enterprise SaaS-платформ.
 
-- **Языки:** C#, JavaScript, TypeScript
-- **Бэкенд:** .NET / .NET Core, ASP.NET Core, Web API, REST API
-- **Фронтенд:** AngularJS, Angular, TypeScript, Kendo UI
-- **Базы данных:** MS SQL Server, MySQL
-- **Прочее:** Обработка документов (DOC/DOCX, PDF), GDPR, поиск адресов/индексов
+- **Remedi (CRM в здравоохранении):** бэкенд-функциональность и API-интеграции для заказа медикаментов и управления домами престарелого ухода.
+- **GEMS (HR / recruitment CRM):** фичи фронта и бэка для высоконагруженной CRM — сотни компаний-клиентов, тысячи пользователей в день.
+- **Обработка документов:** парсинг CV / резюме из DOC/DOCX и PDF.
+- **Комплаенс и интеграции:** GDPR-функциональность; сторонние БД, Web API и поиск адресов / индексов.
+- **Переиспользуемые компоненты:** внутренняя библиотека для гибкого взаимодействия Kendo UI с БД.
+
+**Стек:** C#, .NET / .NET Core, ASP.NET Core, Web API, AngularJS, Angular, TypeScript, Kendo UI, MS SQL Server, MySQL
 
 ---
 
 ### KPMG
 
-*[Smart Tax Solution, BEPS Automation Tool](./projects.ru.md#kpmg)*
+*Платформы налогового комплаенса для налоговых органов по всему миру. [Проекты](./projects.ru.md#kpmg)*
 
 #### Technical Lead | Май 2018 – Сен 2019
 
-Вёл команду и архитектуру на Smart Tax Solution — оптимизация налоговых процессов и compliance для налоговых органов по всему миру. Принимал ключевые технические решения, выполнил миграцию кодовой базы с .NET Framework на .NET Core, проводил код-ревью.
+Вёл команду и архитектуру Smart Tax Solution — сервиса оптимизации налоговых процессов и комплаенса.
 
-- **Бэкенд:** C#, .NET Core, ASP.NET, Web API, EF Core, LINQ, OData
-- **Фронтенд:** Angular 8, TypeScript, D3.js, Material Design, DevExpress
-- **Архитектура и данные:** CQRS, DDD, MS SQL
+- **Техническое лидерство:** принимал ключевые технические решения, проводил код-ревью.
+- **Миграция:** перевёл кодовую базу с .NET Framework на .NET Core.
+- **Архитектура:** CQRS и DDD поверх ASP.NET Web API и OData; фронтенд на Angular 8 с визуализацией на D3.js.
+
+**Стек:** C#, .NET Core, ASP.NET, Web API, EF Core, OData, CQRS, DDD, MS SQL, Angular 8, TypeScript, D3.js, DevExpress
 
 #### Senior Full-Stack Engineer | Май 2017 – Май 2018
 
-Спроектировал и построил BEPS Automation Tool — налоговые уведомления и отчётность для compliance по BEPS (Base Erosion and Profit Shifting). Бэкенд на ASP.NET с REST API и OData-эндпоинтами; фронтенд на Angular с визуализацией на D3.js.
+Спроектировал и построил BEPS Automation Tool — налоговые уведомления и отчётность для комплаенса по BEPS (Base Erosion and Profit Shifting): бэкенд на ASP.NET с REST API и OData-эндпоинтами, фронтенд на Angular с визуализацией на D3.js.
 
-- **Бэкенд:** C#, .NET Framework, ASP.NET, Web API, EF, LINQ, OData
-- **Фронтенд:** AngularJS, Angular, TypeScript, D3.js
-- **Базы данных:** MS SQL
+**Стек:** C#, .NET Framework, ASP.NET, Web API, EF, OData, MS SQL, AngularJS, Angular, TypeScript, D3.js
 
 ---
 
 ### ООО «Дом ПК»
 
-*[Донорство крови, Соц.-полит. дашборд, Энергорынок, ФИС ГИА, TESLA](./projects.ru.md#dom-pk)*
+*Государственные информационные системы для министерств: здравоохранение, образование, энергетика. [Проекты](./projects.ru.md#dom-pk)*
 
 #### Technical Lead | Апр 2016 – Апр 2017
 
-Вёл систему регуляторных данных донорства крови (Минздрав) и дашборд социально-политических метрик — архитектуру данных, REST API, аналитические дашборды на D3.js, интеграцию регуляторного compliance.
+- **Система регуляторных данных донорства крови (Минздрав):** вёл архитектуру данных, REST API и интеграцию регуляторного комплаенса.
+- **Дашборд социально-политических метрик:** аналитические дашборды на D3.js для поддержки решений госслужащих.
 
-- **Бэкенд:** C#, .NET Framework, ASP.NET Web API, EF, Dapper, LINQ
-- **Фронтенд:** jQuery, D3.js, Telerik, DevExpress
-- **Данные и DevOps:** MSSQL, TeamCity, SVN, IIS
+**Стек:** C#, .NET Framework, ASP.NET Web API, EF, Dapper, MSSQL, jQuery, D3.js, Telerik, DevExpress, TeamCity
 
 #### Senior Full-Stack Engineer | Апр 2015 – Апр 2016
 
-Строил информационно-аналитические системы для госучреждений (образование, энергетика) — обработка результатов ЕГЭ (ФИС ГИА), портал отраслевых событий (TESLA), портал балансирующего энергорынка и автоматизация планирования. REST API, интерактивные дашборды, оптимизация MSSQL, электронная подпись CryptoPro.
+Информационно-аналитические системы для госучреждений: REST API, интерактивные дашборды, оптимизация MSSQL.
 
-- **Бэкенд:** C#, .NET Framework, ASP.NET Web API/Web Forms, EF, Dapper, ADO.NET, LINQ
-- **Фронтенд:** AngularJS, Angular 2, Knockout JS, jQuery, Bootstrap
-- **Данные и безопасность:** MSSQL, CryptoPro
+- **ФИС ГИА:** приём данных и обработка результатов ЕГЭ.
+- **Портал отраслевых событий (TESLA):** каталог событий, регистрация и админ-панель.
+- **Балансирующий энергорынок:** портал участников и автоматизация планирования, электронная подпись CryptoPro.
+
+**Стек:** C#, .NET Framework, ASP.NET Web API/Web Forms, EF, Dapper, ADO.NET, MSSQL, AngularJS, Angular 2, Knockout JS, jQuery, CryptoPro
 
 ---
 
 ### Европейская медиагруппа (ЕМГ)
 
-*[Web Expenses, ITpedia, HelpDesk + AddInn](./projects.ru.md#emg)*
+*Медиахолдинг; внутренняя автоматизация. [Проекты](./projects.ru.md#emg)*
 
 #### Full-Stack Engineer | Июл 2013 – Апр 2015
 
 Разработал первую в компании веб-систему бюджетного планирования на ASP.NET WebForms. Поддерживал внутренние системы статистики радиовещания, создавал десктопные приложения на WinForms для службы техподдержки и базы знаний.
 
-- **Бэкенд:** C#, .NET Framework, ASP.NET Web Forms, WinForms, ADO.NET
-- **Фронтенд:** jQuery, Bootstrap, Telerik
-- **Базы данных:** MS SQL Server
+**Стек:** C#, .NET Framework, ASP.NET Web Forms, WinForms, ADO.NET, MS SQL Server, jQuery, Bootstrap, Telerik
 
 ---
 
 ### DEPO Computers
 
-*[Ранние роли](./projects.ru.md#earlier-roles)*
+*Производитель компьютеров. [Ранние роли](./projects.ru.md#earlier-roles)*
 
 #### Инженер | Мар 2013 – Июн 2013
 
 Оптимизировал хранимые процедуры и T-SQL-запросы для обработки статистики в OLAP-кубах, разрабатывал системы отчётности для сбора и анализа данных о деятельности компании в поддержку принятия решений. Устранял проблемы производительности приложений и администрировал базы данных MS SQL (надёжность и доступность).
 
-- **Базы данных:** MSSQL, Transact-SQL
+**Стек:** MSSQL, Transact-SQL
 
 ---
 
 ### ООО «Химоил»
 
-*[Автоматизация бизнес-процессов (ХиМ)](./projects.ru.md#himoil)*
+*Внутренняя автоматизация бизнес-процессов. [Проекты](./projects.ru.md#himoil)*
 
 #### Инженер-программист | Ноя 2008 – Фев 2013
 
 Спроектировал и построил систему автоматизации бизнес-процессов (проект «ХиМ») на C# / .NET Framework / WinForms с MSSQL — существенно сократив время выполнения задач и улучшив качество обслуживания клиентов. Начинал системным администратором (инфраструктура, бэкапы, отчётность, поддержка пользователей) и за год вырос до инженера-программиста.
 
-- **Бэкенд:** C#, .NET Framework, WinForms, ADO.NET
-- **Базы данных:** MSSQL, Transact-SQL
+**Стек:** C#, .NET Framework, WinForms, ADO.NET, MSSQL, Transact-SQL
 
 ---
 
