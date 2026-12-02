@@ -75,7 +75,7 @@
 
 Эпизодически или в прошлых проектах — могу быстро вернуться.
 
-- **C / C++ (11 / 17)** · since 2020 · прошивка Empire of Bloom
+- **C / C++ (11 / 17)** · since 2022 · прошивка Empire of Bloom
 - **FreeRTOS** · since 2022 · embedded прошивка Empire of Bloom
 - **Modbus** · since 2022 · Empire of Bloom, Production Line Monitor
 - **Mosquitto (MQTT broker)** · since 2022 · IoT backbone Empire of Bloom

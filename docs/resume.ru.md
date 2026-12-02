@@ -16,7 +16,7 @@ Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы о
 
 ### Xnata — мульти-тенантная commerce/content-платформа (свой продукт)
 
-*SaaS для commerce- и content-витрин: доменные основатели запускают магазины, wiki и маркетплейсы без переписывания инженерии. Работает на [tea.community](https://tea.community) (чайная wiki) и [tea.express](https://tea.express) (локальный магазин в Китае с отправкой по всему миру). [Проекты](./projects.ru.md#personal-projects)*
+*SaaS для commerce- и content-витрин: доменные основатели запускают магазины, wiki и маркетплейсы без переписывания инженерии. Работает у платящих клиентов и на [tea.community](https://tea.community) (чайная wiki) и [tea.express](https://tea.express) (локальный магазин в Китае с отправкой по всему миру). [Проекты](./projects.ru.md#personal-projects)*
 
 #### Founder | 2025 – наст. время
 
@@ -72,6 +72,21 @@ Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы о
 - **Empire of Bloom** (с 2022): запустил платформу — мультиплатформенный eCommerce и real-time Fleet Tracking Platform на Go.
 
 **Стек:** C#, .NET Core, EF Core, Go, gRPC, RabbitMQ, SignalR, MQTT, PostgreSQL, TimescaleDB, TypeScript, Vue 3, Next.js, React
+
+---
+
+### PPC Entourage · Contract
+
+*SaaS для продавцов Amazon: автоматическое управление рекламными кампаниями и ставками через Amazon Advertising и Seller API. [Проекты](./projects.ru.md#ppc-entourage)*
+
+#### Software Engineer | Сен 2021 – Дек 2021
+
+Краткосрочный контракт параллельно основной занятости, фокус на производительности.
+
+- **Стоимость инфраструктуры:** профилировал и оптимизировал продукт, чтобы он работал экономнее на AWS, снизив затраты на инфраструктуру.
+- **Отзывчивость:** ускорил интерфейс, чтобы приложение ощутимо быстрее работало для клиентов.
+
+**Стек:** React, Node.js, PostgreSQL, AWS
 
 ---
 

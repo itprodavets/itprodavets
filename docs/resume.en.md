@@ -16,7 +16,7 @@ Hands-on Senior Forward Deployed AI Engineer who takes LLM systems from customer
 
 ### Xnata — Multi-tenant Commerce/Content Platform (own product)
 
-*SaaS for commerce and content storefronts that lets domain-expert founders launch stores, wikis and marketplaces without redoing the engineering. Live on [tea.community](https://tea.community) (tea wiki) and [tea.express](https://tea.express) (China-local tea store shipping worldwide). [Projects](./projects.en.md#personal-projects)*
+*SaaS for commerce and content storefronts that lets domain-expert founders launch stores, wikis and marketplaces without redoing the engineering. Live with paying tenants and on [tea.community](https://tea.community) (tea wiki) and [tea.express](https://tea.express) (China-local tea store shipping worldwide). [Projects](./projects.en.md#personal-projects)*
 
 #### Founder | 2025 – Present
 
@@ -72,6 +72,21 @@ Embedded in client teams, shipping production systems end-to-end.
 - **Empire of Bloom** (from 2022): started the platform: multi-platform eCommerce and the real-time Fleet Tracking Platform in Go.
 
 **Stack:** C#, .NET Core, EF Core, Go, gRPC, RabbitMQ, SignalR, MQTT, PostgreSQL, TimescaleDB, TypeScript, Vue 3, Next.js, React
+
+---
+
+### PPC Entourage · Contract
+
+*SaaS for Amazon sellers: automated ad campaign and bid management on the Amazon Advertising and Seller APIs. [Projects](./projects.en.md#ppc-entourage)*
+
+#### Software Engineer | Sep 2021 – Dec 2021
+
+Short contract alongside primary employment, focused on performance.
+
+- **Infrastructure cost:** profiled and optimized the product to run leaner on AWS, reducing infrastructure cost.
+- **Responsiveness:** improved interface responsiveness so the app felt noticeably faster for customers.
+
+**Stack:** React, Node.js, PostgreSQL, AWS
 
 ---
 

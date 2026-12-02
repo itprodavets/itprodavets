@@ -75,7 +75,7 @@ Regular production use, ship features end-to-end.
 
 Occasional or past use — can ramp up quickly.
 
-- **C / C++ (11 / 17)** · since 2020 · Empire of Bloom firmware
+- **C / C++ (11 / 17)** · since 2022 · Empire of Bloom firmware
 - **FreeRTOS** · since 2022 · Empire of Bloom embedded firmware
 - **Modbus** · since 2022 · Empire of Bloom, Production Line Monitor
 - **Mosquitto (MQTT broker)** · since 2022 · Empire of Bloom IoT backbone

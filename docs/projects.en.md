@@ -33,14 +33,14 @@
 
 ### Smart Tax Solution
 - Role: Team Lead
-- Duration: March 2018 – September 2019
+- Duration: May 2018 – September 2019
 - Description: Web service for tax process optimization and compliance for tax authorities worldwide. Team Lead — designed architecture, led development, and shipped compliance workflows handling complex international tax requirements.
 - Technologies: C#, .NET Core, ASP.NET, Web API, EF Core, LINQ, OData, CQRS, DDD, MS SQL, TypeScript, AngularJS, Angular 8, D3.js, Material Design, DevExpress
 
 
 ### BEPS Automation Tool
 - Role: Architect / Team Lead / Senior Developer
-- Duration: May 2017 – March 2018
+- Duration: May 2017 – May 2018
 - Description: Tax notification and reporting platform serving tax authorities worldwide for BEPS (Base Erosion and Profit Shifting) compliance. Designed compliance workflows, formalized API contracts, and led migration of legacy systems to modern stack.
 - Technologies: C#, .NET Framework, ASP.NET, Web API, EF, LINQ, OData, CQRS, DDD, MS SQL, TypeScript, AngularJS, Angular 2-8, D3.js, Material Design, DevExpress
 
