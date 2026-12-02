@@ -24,7 +24,7 @@ Design and build the platform end-to-end, solo: 41 runtime projects (29 backend 
 
 - **Agent orchestration & workflows:** orchestrate AI coding agents and sub-agents across the platform's repositories: tool execution, context assembly (a slim always-loaded set, the rest pulled in on demand), versioned rules and on-demand skills, a task system with tracked plans that survives context compaction, and build/test gates that require evidence before work counts as done.
 - **Engineering integrations:** connect agents to GitLab, CI/CD and observability (Seq, Prometheus/Grafana) through MCP and API integrations.
-- **AI access layer (MCP):** McpGateway turns AI-client requests into platform gRPC calls behind API keys and scopes, giving agents controlled access to catalogs, storefronts, orders, search and semantic retrieval through the same authorization path as the human UIs.
+- **AI access layer (MCP):** built McpGateway so LLM agents act on the platform, not just chat about it: typed tools over catalogs, storefronts, orders, search and semantic retrieval become platform gRPC calls behind API keys and scopes; read-only tools are kept apart from tools that change state; every call goes through the same authorization and tenant isolation (tenant_id + row-level security) as the human UIs, with no separate agent path to keep in sync.
 - **Search & retrieval:** SearchService and AssistantService over Qdrant vector search; EmbeddingWorker with Ollama as the primary path and OpenAI as fallback; ClickHouse analytics.
 - **Platform architecture:** bounded-context services on .NET 10 with shared platform libraries, gRPC contracts, outbox/inbox over RabbitMQ, Keycloak/OIDC, and observability through OpenTelemetry, Prometheus/Grafana and Seq.
 - **Storefront runtime:** Shopify-style themes-as-code with Liquid SSR, Live/Draft/Backup themes, custom domains/SSL, a visual editor and the `dkh-theme` CLI; both tea storefronts run from one source-controlled theme bundle without forks.
@@ -42,7 +42,7 @@ Design and build the platform end-to-end, solo: 41 runtime projects (29 backend 
 
 Build production AI inside the client's business: assistants and LLM agents grounded on the business's own data via RAG, plus the marketing and lead-generation layer of the Empire of Bloom eCommerce platform.
 
-- **LLM applications & RAG:** AI Operations Assistant for the container fleet: retrieval over technical docs, maintenance logs and telemetry for diagnostics, with generated incident reports.
+- **LLM applications & RAG:** AI Operations Assistant for fleet diagnostics: documentation and maintenance logs are embedded and retrieved, while telemetry is queried and computed and passed in as structured context; answers cite their sources, and each diagnosis becomes a draft incident report the operator edits instead of writing from scratch.
 - **Copilots:** operations, support and sales assistants grounded on the client's own data.
 - **Lead generation:** marketing module that captures, scores and routes prospects from web and marketing traffic.
 - **Production integration:** assistants run as services inside the client platform over gRPC/REST, Redis and RabbitMQ, on PostgreSQL and TimescaleDB.
