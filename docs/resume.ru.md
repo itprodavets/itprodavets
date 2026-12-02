@@ -16,7 +16,7 @@ Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы о
 
 ### Xnata — мульти-тенантная commerce/content-платформа (свой продукт)
 
-*SaaS для commerce- и content-витрин: доменные основатели запускают магазины, wiki и маркетплейсы без переписывания инженерии. Работает у платящих клиентов и на [tea.community](https://tea.community) (чайная wiki) и [tea.express](https://tea.express) (локальный магазин в Китае с отправкой по всему миру). [Проекты](./projects.ru.md#personal-projects)*
+*SaaS для commerce- и content-витрин: доменные основатели запускают магазины, wiki и маркетплейсы без переписывания инженерии. Работает у 2 платящих B2B-клиентов и на [tea.community](https://tea.community) (чайная wiki) и [tea.express](https://tea.express) (локальный магазин в Китае с отправкой по всему миру). [Проекты](./projects.ru.md#personal-projects)*
 
 #### Founder | 2025 – наст. время
 

@@ -16,7 +16,7 @@ Hands-on Senior Forward Deployed AI Engineer who takes LLM systems from customer
 
 ### Xnata — Multi-tenant Commerce/Content Platform (own product)
 
-*SaaS for commerce and content storefronts that lets domain-expert founders launch stores, wikis and marketplaces without redoing the engineering. Live with paying tenants and on [tea.community](https://tea.community) (tea wiki) and [tea.express](https://tea.express) (China-local tea store shipping worldwide). [Projects](./projects.en.md#personal-projects)*
+*SaaS for commerce and content storefronts that lets domain-expert founders launch stores, wikis and marketplaces without redoing the engineering. Live with 2 paying B2B clients and on [tea.community](https://tea.community) (tea wiki) and [tea.express](https://tea.express) (China-local tea store shipping worldwide). [Projects](./projects.en.md#personal-projects)*
 
 #### Founder | 2025 – Present
 
