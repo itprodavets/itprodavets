@@ -2,7 +2,9 @@
 
 Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы от discovery с заказчиком до продакшена внутри инфраструктуры клиента. Построил MCP-шлюз, через который AI-агенты выполняют действия в мульти-тенантной commerce-платформе с той же авторизацией и изоляцией тенантов, что и операторы-люди; RAG-ассистента, который диагностирует сбои IoT-флота по документации, журналам обслуживания и телеметрии; agentic-процесс разработки, позволяющий одному инженеру вести платформу из 40+ сервисов. За этим 15+ лет enterprise-систем в IoT, e-commerce, здравоохранении, госсекторе и налоговом комплаенсе, из них последние 6+ лет внутри клиентских команд.
 
-[itprodavets@gmail.com](mailto:itprodavets@gmail.com) · [WhatsApp](https://wa.me/85291534925) · [LinkedIn](https://www.linkedin.com/in/itprodavets/) · [Telegram](https://t.me/itprodavets) · [Reddit](https://www.reddit.com/user/itprodavets/)
+[itprodavets@gmail.com](mailto:itprodavets@gmail.com) · [WhatsApp](https://wa.me/85291534925) · [LinkedIn](https://www.linkedin.com/in/itprodavets/) · [GitHub](https://github.com/itprodavets) · [Telegram](https://t.me/itprodavets) · [Reddit](https://www.reddit.com/user/itprodavets/)
+
+Открыт к удалённой работе, командировкам к клиентам и релокации.
 
 - **AI / LLM:** Claude API, OpenAI, Azure OpenAI, AWS Bedrock, Ollama; Semantic Kernel, MCP, RAG, embeddings, semantic search, Qdrant; OpenEvals (golden sets, LLM-as-judge), Langfuse, guardrails, structured outputs, tool use, prompt caching, контроль стоимости и задержки
 - **Языки:** C#, Go, Python, TypeScript, JavaScript, SQL, C/C++, Bash

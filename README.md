@@ -6,11 +6,14 @@
 
 Hands-on Senior Forward Deployed AI Engineer who takes LLM systems from customer discovery to production inside the client's infrastructure. Built an MCP gateway that lets AI agents act on a multi-tenant commerce platform through the same authorization and tenant isolation as human operators, a RAG operations assistant that diagnoses IoT fleet failures from documentation, maintenance logs and telemetry, and an agentic development workflow that lets one engineer run a 40+ service platform. Backed by 15+ years of enterprise systems in IoT, e-commerce, healthcare, government and tax compliance, the last 6+ embedded with client teams.
 
+Open to remote work, travel to client sites and relocation.
+
 Currently building Xnata ([xnata.com](https://xnata.com)) — a multi-tenant commerce/content platform with 41 runtime projects, Shopify-style Liquid themes-as-code, MCP/RAG/search, staff operations apps, and live tea storefronts: [tea.community](https://tea.community) as a tea wiki and [tea.express](https://tea.express) as a China-local store shipping worldwide.
 
 [![Email](https://img.shields.io/badge/itprodavets@gmail.com-D14836?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:itprodavets@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/85291534925)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-itprodavets-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itprodavets/)
+[![GitHub](https://img.shields.io/badge/GitHub-itprodavets-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itprodavets)
 [![Telegram](https://img.shields.io/badge/Telegram-itprodavets-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/itprodavets)
 [![Reddit](https://img.shields.io/badge/Reddit-itprodavets-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/itprodavets/)
 [![Resume Site](https://img.shields.io/badge/Resume_Site-0066CC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itprodavets.github.io/itprodavets/)

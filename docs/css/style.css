@@ -391,6 +391,8 @@ body {
 .resume-contact-link.whatsapp:focus-visible { color: #25d366; }
 .resume-contact-link.linkedin:hover,
 .resume-contact-link.linkedin:focus-visible { color: #0a66c2; }
+.resume-contact-link.github:hover,
+.resume-contact-link.github:focus-visible { color: #6e5494; }
 .resume-contact-link.telegram:hover,
 .resume-contact-link.telegram:focus-visible { color: #229ed9; }
 .resume-contact-link.reddit:hover,

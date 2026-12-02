@@ -2,7 +2,9 @@
 
 Hands-on Senior Forward Deployed AI Engineer who takes LLM systems from customer discovery to production inside the client's infrastructure. Built an MCP gateway that lets AI agents act on a multi-tenant commerce platform through the same authorization and tenant isolation as human operators, a RAG operations assistant that diagnoses IoT fleet failures from documentation, maintenance logs and telemetry, and an agentic development workflow that lets one engineer run a 40+ service platform. Backed by 15+ years of enterprise systems in IoT, e-commerce, healthcare, government and tax compliance, the last 6+ embedded with client teams.
 
-[itprodavets@gmail.com](mailto:itprodavets@gmail.com) · [WhatsApp](https://wa.me/85291534925) · [LinkedIn](https://www.linkedin.com/in/itprodavets/) · [Telegram](https://t.me/itprodavets) · [Reddit](https://www.reddit.com/user/itprodavets/)
+[itprodavets@gmail.com](mailto:itprodavets@gmail.com) · [WhatsApp](https://wa.me/85291534925) · [LinkedIn](https://www.linkedin.com/in/itprodavets/) · [GitHub](https://github.com/itprodavets) · [Telegram](https://t.me/itprodavets) · [Reddit](https://www.reddit.com/user/itprodavets/)
+
+Open to remote work, travel to client sites and relocation.
 
 - **AI / LLM:** Claude API, OpenAI, Azure OpenAI, AWS Bedrock, Ollama; Semantic Kernel, MCP, RAG, embeddings, semantic search, Qdrant; OpenEvals (golden sets, LLM-as-judge), Langfuse, guardrails, structured outputs, tool use, prompt caching, cost and latency control
 - **Languages:** C#, Go, Python, TypeScript, JavaScript, SQL, C/C++, Bash
