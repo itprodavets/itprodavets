@@ -8,7 +8,7 @@
 
 - **AWS — production exposure:** PPC Entourage (конкретные managed services не раскрыты)
 - **Microsoft Azure — production:** Azure OpenAI в AI Operations Assistant Empire of Bloom
-- **Cross-cloud foundation:** Terraform/IaC; подтверждённые production-стеком Docker, Kubernetes, Cloudflare Tunnel/Workers, GitLab CI, GitHub Actions, OpenTelemetry, Prometheus/Grafana; переносимые паттерны IAM, networking, secrets, observability и CI/CD
+- **Cross-cloud foundation:** Terraform/IaC (Xnata, Empire of Bloom); подтверждённые production-стеком Docker, Kubernetes, Cloudflare Tunnel/Workers, GitLab CI, GitHub Actions, OpenTelemetry, Prometheus/Grafana; переносимые паттерны IAM, networking, secrets, observability и CI/CD
 
 ## Primary
 
@@ -56,6 +56,10 @@
 - **RAG (Retrieval-Augmented Generation)** · since 2023 · Xnata, AI ops Empire of Bloom
 - **Semantic Kernel** · since 2024 · AI Operations Assistant Empire of Bloom
 - **Qdrant** · since 2024 · Xnata, AI ops Empire of Bloom
+- **Claude API / AWS Bedrock** · since 2024 · Xnata, AI Operations Assistant Empire of Bloom
+- **OpenEvals (golden sets, LLM-as-judge)** · since 2024 · Xnata, AI Operations Assistant Empire of Bloom
+- **Langfuse (LLM observability)** · since 2024 · Xnata, AI Operations Assistant Empire of Bloom
+- **Terraform** · since 2022 · Xnata, Empire of Bloom
 - **MCP (Model Context Protocol)** · since 2025 · Xnata MCP-гейтвей
 - **S3 / MinIO-compatible storage** · since 2025 · Xnata MediaService and storefront assets
 - **Testcontainers** · since 2025 · Xnata integration testing
@@ -65,7 +69,7 @@
 - **GitHub Actions** · since 2022 · Xnata (зеркало), сайты itprodavets
 - **Serilog** · since 2020 · Xnata, tea.community, tea.express, KPMG
 - **OpenTelemetry** · since 2023 · Xnata, tea.community, tea.express
-- **Python (3)** · since 2023 · AI-инструменты, скрипты автоматизации
+- **Python (3)** · since 2023 · Xnata, AI-инструменты, скрипты автоматизации
 
 ## Familiar
 

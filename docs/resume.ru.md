@@ -8,7 +8,7 @@ Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы о
 - **Бэкенд:** .NET Framework/.NET Core/.NET 10, ASP.NET Core, gRPC, REST/GraphQL, RabbitMQ, SignalR, MQTT, MediatR, FluentValidation
 - **Фронтенд и приложения:** Next.js 16, React 19, TypeScript, Vue.js, Angular, Tailwind CSS 4, DaisyUI, Avalonia (десктоп/мобайл), Telegram Mini App, WebSocket
 - **Базы данных:** PostgreSQL/MySQL/MSSQL, TimescaleDB, ClickHouse, MongoDB, Redis
-- **AI/ML:** OpenAI API, Azure OpenAI, Ollama, Semantic Kernel, RAG, MCP, Qdrant, Embeddings, semantic search; evals (golden sets, LLM-as-judge), LLM observability, guardrails, structured outputs, tool use, prompt caching, контроль стоимости и задержки
+- **AI/ML:** OpenAI API, Azure OpenAI, Claude API, AWS Bedrock, Ollama, Semantic Kernel, RAG, MCP, Qdrant, Embeddings, semantic search; evals на OpenEvals (golden sets, LLM-as-judge), LLM observability на Langfuse, guardrails, structured outputs, tool use, prompt caching, контроль стоимости и задержки
 - **Облачные платформы:** AWS (PPC Entourage), Azure OpenAI (Empire of Bloom)
 - **Архитектура и DevOps:** Микросервисы, CQRS, DDD, Event-Driven, Cloud-native, Terraform, Docker, Kubernetes, IAM/VPC networking, Prometheus/Grafana, OpenTelemetry, CI/CD
 
@@ -26,11 +26,12 @@ Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы о
 - **Интеграции с инженерными системами:** подключаю агентов к GitLab, CI/CD и observability (Seq, Prometheus/Grafana) через MCP и API.
 - **AI-доступ (MCP):** построил McpGateway, через который LLM-агенты действуют в платформе, а не только отвечают в чате: типизированные инструменты над каталогами, витринами, заказами, поиском и семантическим извлечением превращаются в gRPC-вызовы платформы под API-ключами и scopes; инструменты разделены на три уровня: только чтение, действие и предложение действия, которое выполняется после одобрения человеком; каждый вызов проходит ту же авторизацию и изоляцию тенантов (tenant_id + row-level security), что и UI для людей, без отдельного пути для агентов, который пришлось бы синхронизировать.
 - **Поиск и извлечение:** SearchService и AssistantService поверх векторного поиска Qdrant; EmbeddingWorker с Ollama как основным путём и OpenAI как резервным; аналитика в ClickHouse.
+- **Оценка качества и LLM observability:** наборы OpenEvals (golden sets, LLM-as-judge) для качества ассистента и поиска, трассировка в Langfuse с учётом стоимости и задержки, structured outputs и guardrails на ответах модели, prompt caching.
 - **Архитектура платформы:** сервисы по bounded context на .NET 10 с общими платформенными библиотеками, gRPC-контрактами, outbox/inbox поверх RabbitMQ, Keycloak/OIDC и observability через OpenTelemetry, Prometheus/Grafana и Seq.
 - **Storefront runtime:** Shopify-style themes-as-code с Liquid SSR, темы Live/Draft/Backup, собственные домены/SSL, визуальный редактор и CLI `dkh-theme`; обе чайные витрины работают из одного бандла темы в git без форков.
 - **Operations-приложения:** сервисы корзины, заказов, склада, логистики и таможни; приложения на Avalonia (десктоп/Android) для склада, инспекции и POS со сканированием штрихкодов, чеками ESC/POS и этикетками ZPL.
 
-**Стек:** C# 14, .NET 10, gRPC, PostgreSQL, Redis, RabbitMQ, Qdrant, Ollama, OpenAI, MCP, Next.js 16, React 19, TypeScript, Keycloak, Docker, Kubernetes, GitLab CI
+**Стек:** C# 14, .NET 10, Python, gRPC, PostgreSQL, Redis, RabbitMQ, Qdrant, Ollama, OpenAI, MCP, OpenEvals, Langfuse, Next.js 16, React 19, TypeScript, Keycloak, Docker, Kubernetes, Terraform, GitLab CI
 
 ---
 
@@ -43,11 +44,12 @@ Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы о
 Вывожу в прод AI внутри бизнеса клиента: ассистенты и LLM-агенты, заземлённые на данных бизнеса через RAG, плюс маркетинговый слой и лидогенерация в e-commerce платформе Empire of Bloom.
 
 - **LLM-приложения и RAG:** AI Operations Assistant для диагностики флота: документация и журналы обслуживания индексируются и извлекаются через RAG, а телеметрия запрашивается и считается и передаётся модели как структурированный контекст; ответы ссылаются на источники, а каждая диагностика превращается в черновик отчёта об инциденте, который оператор правит, а не пишет с нуля.
+- **Оценка качества и guardrails:** регрессионные наборы OpenEvals (golden sets, LLM-as-judge) для операционного ассистента, трассировка в Langfuse по стоимости и задержке, structured outputs и guardrails на ответах ассистента.
 - **Копайлоты:** ассистенты для операций, поддержки и продаж, заземлённые на собственных данных клиента.
 - **Лидогенерация:** маркетинговый модуль, который захватывает, оценивает и распределяет лидов из веб- и маркетингового трафика.
 - **Интеграция в продакшен:** ассистенты работают как сервисы внутри платформы клиента поверх gRPC/REST, Redis и RabbitMQ, на PostgreSQL и TimescaleDB.
 
-**Стек:** Semantic Kernel, Azure OpenAI, Qdrant, MCP, C#, .NET 9, Go, gRPC, PostgreSQL, TimescaleDB, Redis, RabbitMQ
+**Стек:** Semantic Kernel, Azure OpenAI, Qdrant, MCP, OpenEvals, Langfuse, C#, .NET 9, Go, gRPC, PostgreSQL, TimescaleDB, Redis, RabbitMQ
 
 #### Technical Lead | Сен 2023 – Сен 2024
 
@@ -58,7 +60,7 @@ Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы о
 - **Доставка прошивок:** выстроил OTA-инфраструктуру для continuous firmware delivery.
 - **Телеметрия:** данные устройств по MQTT и Modbus в пайплайны PostgreSQL/TimescaleDB, мониторинг в Prometheus и Grafana.
 
-**Стек:** C#, .NET 9, Go, FreeRTOS (C/C++), gRPC, SignalR, MQTT, Modbus, RabbitMQ, PostgreSQL, TimescaleDB, Redis, Docker, Kubernetes
+**Стек:** C#, .NET 9, Go, FreeRTOS (C/C++), gRPC, SignalR, MQTT, Modbus, RabbitMQ, PostgreSQL, TimescaleDB, Redis, Docker, Kubernetes, Terraform
 
 #### Senior Full-Stack Engineer | Сен 2019 – Сен 2023
 

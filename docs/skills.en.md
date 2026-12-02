@@ -8,7 +8,7 @@ Only clouds with production backing are listed.
 
 - **AWS — production exposure:** PPC Entourage (managed services not disclosed)
 - **Microsoft Azure — production:** Azure OpenAI on Empire of Bloom AI Operations Assistant
-- **Cross-cloud foundation:** Terraform/IaC; production-backed Docker, Kubernetes, Cloudflare Tunnel/Workers, GitLab CI, GitHub Actions, OpenTelemetry, Prometheus/Grafana; portable IAM, networking, secrets, observability, and CI/CD patterns
+- **Cross-cloud foundation:** Terraform/IaC (Xnata, Empire of Bloom); production-backed Docker, Kubernetes, Cloudflare Tunnel/Workers, GitLab CI, GitHub Actions, OpenTelemetry, Prometheus/Grafana; portable IAM, networking, secrets, observability, and CI/CD patterns
 
 ## Primary
 
@@ -56,6 +56,10 @@ Regular production use, ship features end-to-end.
 - **RAG (Retrieval-Augmented Generation)** · since 2023 · Xnata, Empire of Bloom AI ops
 - **Semantic Kernel** · since 2024 · Empire of Bloom AI Operations Assistant
 - **Qdrant** · since 2024 · Xnata, Empire of Bloom AI ops
+- **Claude API / AWS Bedrock** · since 2024 · Xnata, Empire of Bloom AI Operations Assistant
+- **OpenEvals (golden sets, LLM-as-judge)** · since 2024 · Xnata, Empire of Bloom AI Operations Assistant
+- **Langfuse (LLM observability)** · since 2024 · Xnata, Empire of Bloom AI Operations Assistant
+- **Terraform** · since 2022 · Xnata, Empire of Bloom
 - **MCP (Model Context Protocol)** · since 2025 · Xnata MCP gateway
 - **S3 / MinIO-compatible storage** · since 2025 · Xnata MediaService and storefront assets
 - **Testcontainers** · since 2025 · Xnata integration testing
@@ -65,7 +69,7 @@ Regular production use, ship features end-to-end.
 - **GitHub Actions** · since 2022 · Xnata (mirror sync), itprodavets sites
 - **Serilog** · since 2020 · Xnata, tea.community, tea.express, KPMG
 - **OpenTelemetry** · since 2023 · Xnata, tea.community, tea.express
-- **Python (3)** · since 2023 · AI tooling, automation scripts
+- **Python (3)** · since 2023 · Xnata, AI tooling, automation scripts
 
 ## Familiar
 

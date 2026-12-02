@@ -8,7 +8,7 @@ Hands-on Senior Forward Deployed AI Engineer who takes LLM systems from customer
 - **Backend:** .NET Framework/.NET Core/.NET 10, ASP.NET Core, gRPC, REST/GraphQL, RabbitMQ, SignalR, MQTT, MediatR, FluentValidation
 - **Frontend & Apps:** Next.js 16, React 19, TypeScript, Vue.js, Angular, Tailwind CSS 4, DaisyUI, Avalonia (desktop/mobile), Telegram Mini App, WebSocket
 - **Databases:** PostgreSQL/MySQL/MSSQL, TimescaleDB, ClickHouse, MongoDB, Redis
-- **AI/ML:** OpenAI API, Azure OpenAI, Ollama, Semantic Kernel, RAG, MCP, Qdrant, Embeddings, semantic search; evals (golden sets, LLM-as-judge), LLM observability, guardrails, structured outputs, tool use, prompt caching, cost and latency control
+- **AI/ML:** OpenAI API, Azure OpenAI, Claude API, AWS Bedrock, Ollama, Semantic Kernel, RAG, MCP, Qdrant, Embeddings, semantic search; evals with OpenEvals (golden sets, LLM-as-judge), LLM observability with Langfuse, guardrails, structured outputs, tool use, prompt caching, cost and latency control
 - **Cloud:** AWS (PPC Entourage), Azure OpenAI (Empire of Bloom)
 - **Architecture & DevOps:** Microservices, CQRS, DDD, Event-Driven, Cloud-native, Terraform, Docker, Kubernetes, IAM/VPC networking, Prometheus/Grafana, OpenTelemetry, CI/CD
 
@@ -26,11 +26,12 @@ Design and build the platform end-to-end, solo: 41 runtime projects (29 backend 
 - **Engineering integrations:** connect agents to GitLab, CI/CD and observability (Seq, Prometheus/Grafana) through MCP and API integrations.
 - **AI access layer (MCP):** built McpGateway so LLM agents act on the platform, not just chat about it: typed tools over catalogs, storefronts, orders, search and semantic retrieval become platform gRPC calls behind API keys and scopes; tools are split into three tiers: read-only, acting, and proposing an action a human approves before it runs; every call goes through the same authorization and tenant isolation (tenant_id + row-level security) as the human UIs, with no separate agent path to keep in sync.
 - **Search & retrieval:** SearchService and AssistantService over Qdrant vector search; EmbeddingWorker with Ollama as the primary path and OpenAI as fallback; ClickHouse analytics.
+- **Evaluation & LLM observability:** OpenEvals suites (golden sets, LLM-as-judge) for assistant and retrieval quality, Langfuse tracing with cost and latency tracking, structured outputs and guardrails on model responses, prompt caching.
 - **Platform architecture:** bounded-context services on .NET 10 with shared platform libraries, gRPC contracts, outbox/inbox over RabbitMQ, Keycloak/OIDC, and observability through OpenTelemetry, Prometheus/Grafana and Seq.
 - **Storefront runtime:** Shopify-style themes-as-code with Liquid SSR, Live/Draft/Backup themes, custom domains/SSL, a visual editor and the `dkh-theme` CLI; both tea storefronts run from one source-controlled theme bundle without forks.
 - **Operations apps:** cart, order, inventory, logistics, warehouse and customs services; Avalonia desktop/Android apps for warehouse, inspection and POS with barcode workflows, ESC/POS receipts and ZPL labels.
 
-**Stack:** C# 14, .NET 10, gRPC, PostgreSQL, Redis, RabbitMQ, Qdrant, Ollama, OpenAI, MCP, Next.js 16, React 19, TypeScript, Keycloak, Docker, Kubernetes, GitLab CI
+**Stack:** C# 14, .NET 10, Python, gRPC, PostgreSQL, Redis, RabbitMQ, Qdrant, Ollama, OpenAI, MCP, OpenEvals, Langfuse, Next.js 16, React 19, TypeScript, Keycloak, Docker, Kubernetes, Terraform, GitLab CI
 
 ---
 
@@ -43,11 +44,12 @@ Design and build the platform end-to-end, solo: 41 runtime projects (29 backend 
 Build production AI inside the client's business: assistants and LLM agents grounded on the business's own data via RAG, plus the marketing and lead-generation layer of the Empire of Bloom eCommerce platform.
 
 - **LLM applications & RAG:** AI Operations Assistant for fleet diagnostics: documentation and maintenance logs are embedded and retrieved, while telemetry is queried and computed and passed in as structured context; answers cite their sources, and each diagnosis becomes a draft incident report the operator edits instead of writing from scratch.
+- **Evaluation & guardrails:** OpenEvals regression suites (golden sets, LLM-as-judge) for the operations assistant, Langfuse tracing for cost and latency, structured outputs and guardrails on assistant responses.
 - **Copilots:** operations, support and sales assistants grounded on the client's own data.
 - **Lead generation:** marketing module that captures, scores and routes prospects from web and marketing traffic.
 - **Production integration:** assistants run as services inside the client platform over gRPC/REST, Redis and RabbitMQ, on PostgreSQL and TimescaleDB.
 
-**Stack:** Semantic Kernel, Azure OpenAI, Qdrant, MCP, C#, .NET 9, Go, gRPC, PostgreSQL, TimescaleDB, Redis, RabbitMQ
+**Stack:** Semantic Kernel, Azure OpenAI, Qdrant, MCP, OpenEvals, Langfuse, C#, .NET 9, Go, gRPC, PostgreSQL, TimescaleDB, Redis, RabbitMQ
 
 #### Technical Lead | Sep 2023 – Sep 2024
 
@@ -58,7 +60,7 @@ Led architecture and the team on the Empire of Bloom smart-container IoT platfor
 - **Firmware delivery:** built OTA infrastructure for continuous firmware delivery.
 - **Telemetry:** device data over MQTT and Modbus into PostgreSQL/TimescaleDB pipelines, monitored with Prometheus and Grafana.
 
-**Stack:** C#, .NET 9, Go, FreeRTOS (C/C++), gRPC, SignalR, MQTT, Modbus, RabbitMQ, PostgreSQL, TimescaleDB, Redis, Docker, Kubernetes
+**Stack:** C#, .NET 9, Go, FreeRTOS (C/C++), gRPC, SignalR, MQTT, Modbus, RabbitMQ, PostgreSQL, TimescaleDB, Redis, Docker, Kubernetes, Terraform
 
 #### Senior Full-Stack Engineer | Sep 2019 – Sep 2023
 
