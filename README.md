@@ -2,9 +2,9 @@
 
 # Denis Kharchenko
 
-**Lead Forward Deployed AI Engineer / Applied AI Lead · Microservices Architect**
+**Senior Forward Deployed AI Engineer**
 
-Hands-on Lead Forward Deployed AI Engineer / Applied AI Lead with 15+ years embedded in enterprise clients across IoT, e-commerce, fintech, healthcare, and government sectors. I help businesses automate operations through AI — shipping production code inside customer realities, not as a vendor demo.
+Hands-on Senior Forward Deployed AI Engineer who takes LLM systems from customer discovery to production inside the client's infrastructure. Built an MCP gateway that lets AI agents act on a multi-tenant commerce platform through the same authorization and tenant isolation as human operators, a RAG operations assistant that diagnoses IoT fleet failures from documentation, maintenance logs and telemetry, and an agentic development workflow that lets one engineer run a 40+ service platform. Backed by 15+ years of enterprise systems in IoT, e-commerce, healthcare, government and tax compliance, the last 6+ embedded with client teams.
 
 Currently building Xnata ([xnata.com](https://xnata.com)) — a multi-tenant commerce/content platform with 41 runtime projects, Shopify-style Liquid themes-as-code, MCP/RAG/search, staff operations apps, and live tea storefronts: [tea.community](https://tea.community) as a tea wiki and [tea.express](https://tea.express) as a China-local store shipping worldwide.
 
