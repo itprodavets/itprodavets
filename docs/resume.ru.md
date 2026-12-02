@@ -4,13 +4,11 @@ Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы о
 
 [itprodavets@gmail.com](mailto:itprodavets@gmail.com) · [WhatsApp](https://wa.me/85291534925) · [LinkedIn](https://www.linkedin.com/in/itprodavets/) · [Telegram](https://t.me/itprodavets) · [Reddit](https://www.reddit.com/user/itprodavets/)
 
-- **Языки:** Go, C#, Python, JavaScript, TypeScript, C++, C, SQL, Bash
-- **Бэкенд:** .NET Framework/.NET Core/.NET 10, ASP.NET Core, gRPC, REST/GraphQL, RabbitMQ, SignalR, MQTT, MediatR, FluentValidation
-- **Фронтенд и приложения:** Next.js 16, React 19, TypeScript, Vue.js, Angular, Tailwind CSS 4, DaisyUI, Avalonia (десктоп/мобайл), Telegram Mini App, WebSocket
-- **Базы данных:** PostgreSQL/MySQL/MSSQL, TimescaleDB, ClickHouse, MongoDB, Redis
-- **AI/ML:** OpenAI API, Azure OpenAI, Claude API, AWS Bedrock, Ollama, Semantic Kernel, RAG, MCP, Qdrant, Embeddings, semantic search; evals на OpenEvals (golden sets, LLM-as-judge), LLM observability на Langfuse, guardrails, structured outputs, tool use, prompt caching, контроль стоимости и задержки
-- **Облачные платформы:** AWS (PPC Entourage), Azure OpenAI (Empire of Bloom)
-- **Архитектура и DevOps:** Микросервисы, CQRS, DDD, Event-Driven, Cloud-native, Terraform, Docker, Kubernetes, IAM/VPC networking, Prometheus/Grafana, OpenTelemetry, CI/CD
+- **AI / LLM:** Claude API, OpenAI, Azure OpenAI, AWS Bedrock, Ollama; Semantic Kernel, MCP, RAG, embeddings, semantic search, Qdrant; OpenEvals (golden sets, LLM-as-judge), Langfuse, guardrails, structured outputs, tool use, prompt caching, контроль стоимости и задержки
+- **Языки:** C#, Go, Python, TypeScript, JavaScript, SQL, C/C++, Bash
+- **Бэкенд и данные:** .NET 10 / ASP.NET Core, gRPC, REST, GraphQL, RabbitMQ, SignalR, MQTT, MediatR; PostgreSQL, TimescaleDB, ClickHouse, MongoDB, Redis, MS SQL, MySQL; микросервисы, DDD, CQRS, event-driven
+- **Фронтенд и приложения:** Next.js 16, React 19, Vue 3, Angular, Tailwind CSS 4, Avalonia (десктоп / Android), Telegram Mini App
+- **Инфраструктура и observability:** AWS, Azure, Docker, Kubernetes, Terraform, GitLab CI, GitHub Actions, Cloudflare, OpenTelemetry, Prometheus/Grafana, Seq
 
 ## Коммерческий опыт
 
@@ -96,15 +94,9 @@ Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы о
 
 #### Senior Full-Stack Engineer | Дек 2019 – Фев 2020
 
-Full-stack разработка двух enterprise SaaS-платформ.
+Full-stack фичи для двух enterprise SaaS-платформ: Remedi — CRM в здравоохранении для заказа медикаментов и домов престарелого ухода, и GEMS — высоконагруженная recruitment CRM (сотни компаний, тысячи пользователей в день), включая парсинг CV (DOC/DOCX, PDF), GDPR-функциональность и сторонние интеграции.
 
-- **Remedi (CRM в здравоохранении):** бэкенд-функциональность и API-интеграции для заказа медикаментов и управления домами престарелого ухода.
-- **GEMS (HR / recruitment CRM):** фичи фронта и бэка для высоконагруженной CRM — сотни компаний-клиентов, тысячи пользователей в день.
-- **Обработка документов:** парсинг CV / резюме из DOC/DOCX и PDF.
-- **Комплаенс и интеграции:** GDPR-функциональность; сторонние БД, Web API и поиск адресов / индексов.
-- **Переиспользуемые компоненты:** внутренняя библиотека для гибкого взаимодействия Kendo UI с БД.
-
-**Стек:** C#, .NET / .NET Core, ASP.NET Core, Web API, AngularJS, Angular, TypeScript, Kendo UI, MS SQL Server, MySQL
+**Стек:** C#, .NET Core, ASP.NET Core, Angular, AngularJS, TypeScript, Kendo UI, MS SQL Server, MySQL
 
 ---
 
@@ -120,13 +112,11 @@ Full-stack разработка двух enterprise SaaS-платформ.
 - **Миграция:** перевёл кодовую базу с .NET Framework на .NET Core.
 - **Архитектура:** CQRS и DDD поверх ASP.NET Web API и OData; фронтенд на Angular 8 с визуализацией на D3.js.
 
-**Стек:** C#, .NET Core, ASP.NET, Web API, EF Core, OData, CQRS, DDD, MS SQL, Angular 8, TypeScript, D3.js, DevExpress
-
 #### Senior Full-Stack Engineer | Май 2017 – Май 2018
 
 Спроектировал и построил BEPS Automation Tool — налоговые уведомления и отчётность для комплаенса по BEPS (Base Erosion and Profit Shifting): бэкенд на ASP.NET с REST API и OData-эндпоинтами, фронтенд на Angular с визуализацией на D3.js.
 
-**Стек:** C#, .NET Framework, ASP.NET, Web API, EF, OData, MS SQL, AngularJS, Angular, TypeScript, D3.js
+**Стек:** C#, .NET Core / .NET Framework, ASP.NET Web API, EF Core, OData, CQRS, DDD, MS SQL, Angular 8 / AngularJS, TypeScript, D3.js, DevExpress
 
 ---
 
@@ -139,8 +129,6 @@ Full-stack разработка двух enterprise SaaS-платформ.
 - **Система регуляторных данных донорства крови (Минздрав):** вёл архитектуру данных, REST API и интеграцию регуляторного комплаенса.
 - **Дашборд социально-политических метрик:** аналитические дашборды на D3.js для поддержки решений госслужащих.
 
-**Стек:** C#, .NET Framework, ASP.NET Web API, EF, Dapper, MSSQL, jQuery, D3.js, Telerik, DevExpress, TeamCity
-
 #### Senior Full-Stack Engineer | Апр 2015 – Апр 2016
 
 Информационно-аналитические системы для госучреждений: REST API, интерактивные дашборды, оптимизация MSSQL.
@@ -149,51 +137,16 @@ Full-stack разработка двух enterprise SaaS-платформ.
 - **Портал отраслевых событий (TESLA):** каталог событий, регистрация и админ-панель.
 - **Балансирующий энергорынок:** портал участников и автоматизация планирования, электронная подпись CryptoPro.
 
-**Стек:** C#, .NET Framework, ASP.NET Web API/Web Forms, EF, Dapper, ADO.NET, MSSQL, AngularJS, Angular 2, Knockout JS, jQuery, CryptoPro
+**Стек:** C#, .NET Framework, ASP.NET Web API / Web Forms, EF, Dapper, ADO.NET, MSSQL, AngularJS, Angular 2, Knockout JS, jQuery, D3.js, Telerik, DevExpress, TeamCity, CryptoPro
 
 ---
 
-### Европейская медиагруппа (ЕМГ)
+### Ранний опыт
 
-*Медиахолдинг; внутренняя автоматизация. [Проекты](./projects.ru.md#emg)*
-
-#### Full-Stack Engineer | Июл 2013 – Апр 2015
-
-Разработал первую в компании веб-систему бюджетного планирования на ASP.NET WebForms. Поддерживал внутренние системы статистики радиовещания, создавал десктопные приложения на WinForms для службы техподдержки и базы знаний.
-
-**Стек:** C#, .NET Framework, ASP.NET Web Forms, WinForms, ADO.NET, MS SQL Server, jQuery, Bootstrap, Telerik
-
----
-
-### DEPO Computers
-
-*Производитель компьютеров. [Ранние роли](./projects.ru.md#earlier-roles)*
-
-#### Инженер | Мар 2013 – Июн 2013
-
-Оптимизировал хранимые процедуры и T-SQL-запросы для обработки статистики в OLAP-кубах, разрабатывал системы отчётности для сбора и анализа данных о деятельности компании в поддержку принятия решений. Устранял проблемы производительности приложений и администрировал базы данных MS SQL (надёжность и доступность).
-
-**Стек:** MSSQL, Transact-SQL
-
----
-
-### ООО «Химоил»
-
-*Внутренняя автоматизация бизнес-процессов. [Проекты](./projects.ru.md#himoil)*
-
-#### Инженер-программист | Ноя 2008 – Фев 2013
-
-Спроектировал и построил систему автоматизации бизнес-процессов (проект «ХиМ») на C# / .NET Framework / WinForms с MSSQL — существенно сократив время выполнения задач и улучшив качество обслуживания клиентов. Начинал системным администратором (инфраструктура, бэкапы, отчётность, поддержка пользователей) и за год вырос до инженера-программиста.
-
-**Стек:** C#, .NET Framework, WinForms, ADO.NET, MSSQL, Transact-SQL
-
----
-
-### ООО «Профит-К»
-
-#### Оператор-ПК | Май 2008 – Ноя 2008
-
-Первая работа после колледжа — в основном IT-поддержка и эксплуатация сайта: модерация и мониторинг сайта компании, SMS-шлюза и интернет-соединения. Здесь впервые на практике соприкоснулся со скриптами и базами данных — отсюда и началась дорога в разработку.
+- **Европейская медиагруппа (ЕМГ)** · Full-Stack Engineer · Июл 2013 – Апр 2015 — первая в компании веб-система бюджетного планирования (ASP.NET Web Forms), системы статистики радиовещания, WinForms-приложения для техподдержки и базы знаний. [Проекты](./projects.ru.md#emg)
+- **DEPO Computers** (производитель компьютеров) · Инженер · Мар 2013 – Июн 2013 — оптимизация T-SQL и обработки статистики в OLAP-кубах; системы отчётности для принятия решений.
+- **ООО «Химоил»** · Инженер-программист · Ноя 2008 – Фев 2013 — за год вырос из системного администратора в инженера-программиста; построил систему автоматизации бизнес-процессов «ХиМ» (C#, WinForms, MSSQL), существенно сократившую время выполнения задач. [Проекты](./projects.ru.md#himoil)
+- **ООО «Профит-К»** · Оператор-ПК · Май 2008 – Ноя 2008 — IT-поддержка и эксплуатация сайта; первое практическое знакомство со скриптами и базами данных.
 
 ## Образование
 

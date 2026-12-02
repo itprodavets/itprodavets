@@ -97,7 +97,7 @@ Deep historical experience — shipped on past projects, not in active use.
 - **jQuery** · 2013–2017 · Dom PK (multiple portals), EMG
 - **Telerik / DevExpress** · 2013–2017 · Dom PK (Blood Donation, Energy Market), EMG (ITpedia, HelpDesk)
 - **CryptoPro CSP** · 2015–2016 · Dom PK Energy Balancing Market Portal
-- **Knockout JS** · 2015–2016 · Dom PK Federal Exam Processing System (ФИС ГИА)
+- **Knockout JS** · 2015–2016 · Dom PK Federal Exam Processing System
 - **AutoMapper / Autofac** · 2015–2016 · Dom PK Industry Events Portal (TESLA)
 - **Bootstrap (3 / 4)** · 2013–2017 · Dom PK, EMG, Himoil web reports
 - **Raw ADO.NET** · 2009–2015 · Himoil (primary data access), EMG

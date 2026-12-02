@@ -4,13 +4,11 @@ Hands-on Senior Forward Deployed AI Engineer who takes LLM systems from customer
 
 [itprodavets@gmail.com](mailto:itprodavets@gmail.com) · [WhatsApp](https://wa.me/85291534925) · [LinkedIn](https://www.linkedin.com/in/itprodavets/) · [Telegram](https://t.me/itprodavets) · [Reddit](https://www.reddit.com/user/itprodavets/)
 
-- **Languages:** Go, C#, Python, JavaScript, TypeScript, C++, C, SQL, Bash
-- **Backend:** .NET Framework/.NET Core/.NET 10, ASP.NET Core, gRPC, REST/GraphQL, RabbitMQ, SignalR, MQTT, MediatR, FluentValidation
-- **Frontend & Apps:** Next.js 16, React 19, TypeScript, Vue.js, Angular, Tailwind CSS 4, DaisyUI, Avalonia (desktop/mobile), Telegram Mini App, WebSocket
-- **Databases:** PostgreSQL/MySQL/MSSQL, TimescaleDB, ClickHouse, MongoDB, Redis
-- **AI/ML:** OpenAI API, Azure OpenAI, Claude API, AWS Bedrock, Ollama, Semantic Kernel, RAG, MCP, Qdrant, Embeddings, semantic search; evals with OpenEvals (golden sets, LLM-as-judge), LLM observability with Langfuse, guardrails, structured outputs, tool use, prompt caching, cost and latency control
-- **Cloud:** AWS (PPC Entourage), Azure OpenAI (Empire of Bloom)
-- **Architecture & DevOps:** Microservices, CQRS, DDD, Event-Driven, Cloud-native, Terraform, Docker, Kubernetes, IAM/VPC networking, Prometheus/Grafana, OpenTelemetry, CI/CD
+- **AI / LLM:** Claude API, OpenAI, Azure OpenAI, AWS Bedrock, Ollama; Semantic Kernel, MCP, RAG, embeddings, semantic search, Qdrant; OpenEvals (golden sets, LLM-as-judge), Langfuse, guardrails, structured outputs, tool use, prompt caching, cost and latency control
+- **Languages:** C#, Go, Python, TypeScript, JavaScript, SQL, C/C++, Bash
+- **Backend & Data:** .NET 10 / ASP.NET Core, gRPC, REST, GraphQL, RabbitMQ, SignalR, MQTT, MediatR; PostgreSQL, TimescaleDB, ClickHouse, MongoDB, Redis, MS SQL, MySQL; microservices, DDD, CQRS, event-driven
+- **Frontend & Apps:** Next.js 16, React 19, Vue 3, Angular, Tailwind CSS 4, Avalonia (desktop / Android), Telegram Mini App
+- **Infrastructure & Observability:** AWS, Azure, Docker, Kubernetes, Terraform, GitLab CI, GitHub Actions, Cloudflare, OpenTelemetry, Prometheus/Grafana, Seq
 
 ## Commercial Experience
 
@@ -96,15 +94,9 @@ Short contract alongside primary employment, focused on performance.
 
 #### Senior Full-Stack Engineer | Dec 2019 – Feb 2020
 
-Full-stack development on two enterprise SaaS platforms.
+Full-stack features on two enterprise SaaS platforms: Remedi, a healthcare CRM for medicine ordering and care homes, and GEMS, a high-load recruitment CRM used by hundreds of companies and thousands of daily users, including CV parsing (DOC/DOCX, PDF), GDPR functionality and third-party integrations.
 
-- **Remedi (healthcare CRM):** backend functionality and API integrations for medicine ordering and Care Homes management.
-- **GEMS (HR / recruitment CRM):** frontend and backend features for a high-load CRM used by hundreds of client companies and thousands of daily users.
-- **Document processing:** CV / résumé parsing from DOC/DOCX and PDF.
-- **Compliance & integrations:** GDPR functionality; third-party databases, Web APIs and address / postcode search.
-- **Reusable components:** internal library for flexible Kendo UI ↔ database interaction.
-
-**Stack:** C#, .NET / .NET Core, ASP.NET Core, Web API, AngularJS, Angular, TypeScript, Kendo UI, MS SQL Server, MySQL
+**Stack:** C#, .NET Core, ASP.NET Core, Angular, AngularJS, TypeScript, Kendo UI, MS SQL Server, MySQL
 
 ---
 
@@ -120,13 +112,11 @@ Led the team and architecture on Smart Tax Solution, a tax-process optimization 
 - **Migration:** moved the codebase from .NET Framework to .NET Core.
 - **Architecture:** CQRS and DDD over ASP.NET Web API and OData; Angular 8 frontend with D3.js visualization.
 
-**Stack:** C#, .NET Core, ASP.NET, Web API, EF Core, OData, CQRS, DDD, MS SQL, Angular 8, TypeScript, D3.js, DevExpress
-
 #### Senior Full-Stack Engineer | May 2017 – May 2018
 
 Designed and built the BEPS Automation Tool for tax notification and reporting under BEPS (Base Erosion and Profit Shifting) compliance: ASP.NET backend with REST API and OData endpoints, Angular frontend with D3.js data visualization.
 
-**Stack:** C#, .NET Framework, ASP.NET, Web API, EF, OData, MS SQL, AngularJS, Angular, TypeScript, D3.js
+**Stack:** C#, .NET Core / .NET Framework, ASP.NET Web API, EF Core, OData, CQRS, DDD, MS SQL, Angular 8 / AngularJS, TypeScript, D3.js, DevExpress
 
 ---
 
@@ -139,61 +129,24 @@ Designed and built the BEPS Automation Tool for tax notification and reporting u
 - **Blood Donation regulatory data system (Ministry of Health):** led data architecture, REST APIs and regulatory-compliance integration.
 - **National Social & Political Metrics dashboard:** analytical dashboards with D3.js for government decision support.
 
-**Stack:** C#, .NET Framework, ASP.NET Web API, EF, Dapper, MSSQL, jQuery, D3.js, Telerik, DevExpress, TeamCity
-
 #### Senior Full-Stack Engineer | Apr 2015 – Apr 2016
 
 Information-analytical systems for government institutions, with REST APIs, interactive dashboards and MSSQL optimization.
 
-- **Federal Exam Processing System (ФИС ГИА):** exam data ingestion and results processing for national exams.
+- **Federal Exam Processing System:** exam data ingestion and results processing for national exams.
 - **Industry Events Portal (TESLA):** event catalog, registration and admin panel.
 - **Energy Balancing Market:** participant portal and planning automation, with CryptoPro digital signatures.
 
-**Stack:** C#, .NET Framework, ASP.NET Web API/Web Forms, EF, Dapper, ADO.NET, MSSQL, AngularJS, Angular 2, Knockout JS, jQuery, CryptoPro
+**Stack:** C#, .NET Framework, ASP.NET Web API / Web Forms, EF, Dapper, ADO.NET, MSSQL, AngularJS, Angular 2, Knockout JS, jQuery, D3.js, Telerik, DevExpress, TeamCity, CryptoPro
 
 ---
 
-### European Media Group (EMG)
+### Earlier Experience
 
-*Media holding; internal automation. [Projects](./projects.en.md#emg)*
-
-#### Full-Stack Engineer | Jul 2013 – Apr 2015
-
-Built the company's first web-based budget planning system on ASP.NET WebForms. Maintained internal broadcasting-statistics systems and developed WinForms desktop applications for the helpdesk and knowledge base.
-
-**Stack:** C#, .NET Framework, ASP.NET Web Forms, WinForms, ADO.NET, MS SQL Server, jQuery, Bootstrap, Telerik
-
----
-
-### DEPO Computers
-
-*Computer manufacturer. [Earlier roles](./projects.en.md#earlier-roles)*
-
-#### Engineer | Mar 2013 – Jun 2013
-
-Optimized T-SQL stored procedures and queries for OLAP-cube statistics processing, and built reporting systems for collecting and analyzing company activity to support decision-making. Resolved application performance issues and administered MS SQL databases for reliability and availability.
-
-**Stack:** MSSQL, Transact-SQL
-
----
-
-### Himoil LLC
-
-*Internal business-process automation. [Projects](./projects.en.md#himoil)*
-
-#### Software Engineer | Nov 2008 – Feb 2013
-
-Designed and built a business-process automation system (project ХиМ) on C# / .NET Framework / WinForms with MSSQL, significantly cutting task-completion time and improving customer-service quality. Started as a system administrator (infrastructure, backups, reporting, user support) and grew into the software-engineer role within a year.
-
-**Stack:** C#, .NET Framework, WinForms, ADO.NET, MSSQL, Transact-SQL
-
----
-
-### Profit-K LLC
-
-#### PC Operator | May 2008 – Nov 2008
-
-Entry-level role right after college — primarily IT support and website operations: moderating and monitoring the company website, SMS gateway, and internet connectivity. First hands-on contact with scripting and databases — the starting point that set me on the path to software development.
+- **European Media Group** · Full-Stack Engineer · Jul 2013 – Apr 2015 — built the company's first web-based budget planning system (ASP.NET Web Forms), broadcasting-statistics systems and WinForms helpdesk and knowledge-base apps. [Projects](./projects.en.md#emg)
+- **DEPO Computers** (computer manufacturer) · Engineer · Mar 2013 – Jun 2013 — optimized T-SQL and OLAP-cube statistics processing; built reporting systems for management decisions.
+- **Himoil LLC** · Software Engineer · Nov 2008 – Feb 2013 — grew from system administrator to software engineer within a year; built a business-process automation system (C#, WinForms, MSSQL) that significantly cut task-completion time. [Projects](./projects.en.md#himoil)
+- **Profit-K LLC** · PC Operator · May 2008 – Nov 2008 — IT support and website operations; first hands-on contact with scripting and databases.
 
 ## Education
 

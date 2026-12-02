@@ -79,10 +79,10 @@
 - Technologies: C#, .NET Framework, ASP.NET Web API, Dapper, MS SQL, AngularJS, jQuery, Bootstrap, CryptoPro, SVN, IIS
 
 
-### Federal Exam Processing System (ФИС ГИА)
+### Federal Exam Processing System
 - Role: Full-Stack Developer
 - Duration: April 2015 – April 2016
-- Description: Federal Information System for processing joint government exam (ЕГЭ) results and university/college attestation. Integration with Ministry of Education infrastructure, web API for exam data ingestion, results processing pipeline, and reporting interfaces.
+- Description: Federal Information System for processing Unified State Exam results and university/college attestation. Integration with Ministry of Education infrastructure, web API for exam data ingestion, results processing pipeline, and reporting interfaces.
 - Technologies: C#, .NET Framework, ASP.NET Web API, ADO.NET, MS SQL, Transact-SQL, LINQ, JavaScript, jQuery, Knockout JS, Bootstrap, SVN, IIS
 
 
@@ -181,7 +181,7 @@ Short-term contract alongside primary employment — performance-focused enginee
 
 ## Himoil LLC — business process automation (November 2008 – February 2013)
 
-### Business Process Automation System (ХиМ)
+### Business Process Automation System
 - Role: Developer
 - Duration: January 2010 – February 2013
 - Description: Business process automation system. Designed and developed internal tooling on C#/.NET Framework/WinForms with MSSQL via ADO.NET. Reduced task completion time and improved customer service quality for the company.
