@@ -4,11 +4,10 @@
 
 ## Облачные платформы и сервисы
 
-Cloud-стек указан с разделением по подтверждённому уровню: AWS и Azure подкреплены production-проектами, Google Cloud — знакомство с экосистемой на уровне архитектуры. Карта сервисов охватывает managed building blocks, которые чаще всего ожидают в cloud-вакансиях США.
+Указаны только облака, подтверждённые production-проектами.
 
-- **AWS — production exposure:** PPC Entourage (конкретные managed services не раскрыты). Карта сервисов: EC2, ECS/EKS/ECR, Lambda, API Gateway, S3, RDS/Aurora, DynamoDB, SQS/SNS/EventBridge, VPC, IAM/Secrets Manager, CloudFront/Route 53, CloudWatch, Bedrock/SageMaker, CloudFormation
-- **Microsoft Azure — production:** Azure OpenAI в AI Operations Assistant Empire of Bloom. Карта экосистемы: AKS/ACR, Container Apps/App Service, Functions/API Management, Blob Storage, Azure SQL/Cosmos DB, Service Bus/Event Hubs, Key Vault, Entra ID, VNet, Front Door, Azure Monitor/Application Insights, Azure OpenAI/AI Foundry/AI Search, Bicep
-- **Google Cloud (GCP) — знакомство на уровне архитектуры:** GKE/Artifact Registry, Cloud Run, Compute Engine, Cloud Functions/API Gateway, Cloud Storage, Cloud SQL/Firestore, Pub/Sub, BigQuery, Vertex AI, VPC, IAM/Secret Manager, Cloud CDN/DNS, Cloud Monitoring
+- **AWS — production exposure:** PPC Entourage (конкретные managed services не раскрыты)
+- **Microsoft Azure — production:** Azure OpenAI в AI Operations Assistant Empire of Bloom
 - **Cross-cloud foundation:** Terraform/IaC; подтверждённые production-стеком Docker, Kubernetes, Cloudflare Tunnel/Workers, GitLab CI, GitHub Actions, OpenTelemetry, Prometheus/Grafana; переносимые паттерны IAM, networking, secrets, observability и CI/CD
 
 ## Primary
@@ -66,12 +65,12 @@ Cloud-стек указан с разделением по подтверждё�
 - **GitHub Actions** · since 2022 · Xnata (зеркало), сайты itprodavets
 - **Serilog** · since 2020 · Xnata, tea.community, tea.express, KPMG
 - **OpenTelemetry** · since 2023 · Xnata, tea.community, tea.express
+- **Python (3)** · since 2023 · AI-инструменты, скрипты автоматизации
 
 ## Familiar
 
 Эпизодически или в прошлых проектах — могу быстро вернуться.
 
-- **Python (3)** · since 2023 · AI-инструменты, скрипты автоматизации
 - **C / C++ (11 / 17)** · since 2020 · прошивка Empire of Bloom
 - **FreeRTOS** · since 2022 · embedded прошивка Empire of Bloom
 - **Modbus** · since 2022 · Empire of Bloom, Production Line Monitor

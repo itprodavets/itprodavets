@@ -8,8 +8,8 @@ Hands-on Senior Forward Deployed AI Engineer who takes LLM systems from customer
 - **Backend:** .NET Framework/.NET Core/.NET 10, ASP.NET Core, gRPC, REST/GraphQL, RabbitMQ, SignalR, MQTT, MediatR, FluentValidation
 - **Frontend & Apps:** Next.js 16, React 19, TypeScript, Vue.js, Angular, Tailwind CSS 4, DaisyUI, Avalonia (desktop/mobile), Telegram Mini App, WebSocket
 - **Databases:** PostgreSQL/MySQL/MSSQL, TimescaleDB, ClickHouse, MongoDB, Redis
-- **AI/ML:** OpenAI API, Azure OpenAI, Ollama, Semantic Kernel, RAG, MCP, Qdrant, Embeddings, semantic search
-- **Cloud:** Production — AWS (PPC Entourage), Azure OpenAI; architecture-level service mapping — AWS EC2/EKS/Lambda/S3/RDS, Azure AKS/Functions/App Service/Blob Storage/Service Bus, GCP GKE/Cloud Run/Cloud SQL/Pub/Sub/BigQuery/Vertex AI
+- **AI/ML:** OpenAI API, Azure OpenAI, Ollama, Semantic Kernel, RAG, MCP, Qdrant, Embeddings, semantic search; evals (golden sets, LLM-as-judge), LLM observability, guardrails, structured outputs, tool use, prompt caching, cost and latency control
+- **Cloud:** AWS (PPC Entourage), Azure OpenAI (Empire of Bloom)
 - **Architecture & DevOps:** Microservices, CQRS, DDD, Event-Driven, Cloud-native, Terraform, Docker, Kubernetes, IAM/VPC networking, Prometheus/Grafana, OpenTelemetry, CI/CD
 
 ## Commercial Experience
@@ -30,7 +30,7 @@ Design and build the platform end-to-end, solo: 41 runtime projects (29 backend 
 - **Storefront runtime:** Shopify-style themes-as-code with Liquid SSR, Live/Draft/Backup themes, custom domains/SSL, a visual editor and the `dkh-theme` CLI; both tea storefronts run from one source-controlled theme bundle without forks.
 - **Operations apps:** cart, order, inventory, logistics, warehouse and customs services; Avalonia desktop/Android apps for warehouse, inspection and POS with barcode workflows, ESC/POS receipts and ZPL labels.
 
-**Stack:** C# 14, .NET 10, gRPC, PostgreSQL, Redis, RabbitMQ, Qdrant, Ollama, OpenAI, MCP, Next.js 16, React 19, TypeScript, Keycloak, Docker, GitLab CI
+**Stack:** C# 14, .NET 10, gRPC, PostgreSQL, Redis, RabbitMQ, Qdrant, Ollama, OpenAI, MCP, Next.js 16, React 19, TypeScript, Keycloak, Docker, Kubernetes, GitLab CI
 
 ---
 

@@ -8,8 +8,8 @@ Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы о
 - **Бэкенд:** .NET Framework/.NET Core/.NET 10, ASP.NET Core, gRPC, REST/GraphQL, RabbitMQ, SignalR, MQTT, MediatR, FluentValidation
 - **Фронтенд и приложения:** Next.js 16, React 19, TypeScript, Vue.js, Angular, Tailwind CSS 4, DaisyUI, Avalonia (десктоп/мобайл), Telegram Mini App, WebSocket
 - **Базы данных:** PostgreSQL/MySQL/MSSQL, TimescaleDB, ClickHouse, MongoDB, Redis
-- **AI/ML:** OpenAI API, Azure OpenAI, Ollama, Semantic Kernel, RAG, MCP, Qdrant, Embeddings, semantic search
-- **Облачные платформы:** Production — AWS (PPC Entourage), Azure OpenAI; карта сервисов на уровне архитектуры — AWS EC2/EKS/Lambda/S3/RDS, Azure AKS/Functions/App Service/Blob Storage/Service Bus, GCP GKE/Cloud Run/Cloud SQL/Pub/Sub/BigQuery/Vertex AI
+- **AI/ML:** OpenAI API, Azure OpenAI, Ollama, Semantic Kernel, RAG, MCP, Qdrant, Embeddings, semantic search; evals (golden sets, LLM-as-judge), LLM observability, guardrails, structured outputs, tool use, prompt caching, контроль стоимости и задержки
+- **Облачные платформы:** AWS (PPC Entourage), Azure OpenAI (Empire of Bloom)
 - **Архитектура и DevOps:** Микросервисы, CQRS, DDD, Event-Driven, Cloud-native, Terraform, Docker, Kubernetes, IAM/VPC networking, Prometheus/Grafana, OpenTelemetry, CI/CD
 
 ## Коммерческий опыт
@@ -30,7 +30,7 @@ Hands-on Senior Forward Deployed AI Engineer: довожу LLM-системы о
 - **Storefront runtime:** Shopify-style themes-as-code с Liquid SSR, темы Live/Draft/Backup, собственные домены/SSL, визуальный редактор и CLI `dkh-theme`; обе чайные витрины работают из одного бандла темы в git без форков.
 - **Operations-приложения:** сервисы корзины, заказов, склада, логистики и таможни; приложения на Avalonia (десктоп/Android) для склада, инспекции и POS со сканированием штрихкодов, чеками ESC/POS и этикетками ZPL.
 
-**Стек:** C# 14, .NET 10, gRPC, PostgreSQL, Redis, RabbitMQ, Qdrant, Ollama, OpenAI, MCP, Next.js 16, React 19, TypeScript, Keycloak, Docker, GitLab CI
+**Стек:** C# 14, .NET 10, gRPC, PostgreSQL, Redis, RabbitMQ, Qdrant, Ollama, OpenAI, MCP, Next.js 16, React 19, TypeScript, Keycloak, Docker, Kubernetes, GitLab CI
 
 ---
 

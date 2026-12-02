@@ -4,11 +4,10 @@ Stack organized by how I use it today — not by self-rated proficiency. **"Sinc
 
 ## Cloud Platforms & Services
 
-Cloud coverage is stated by evidence level: AWS and Azure have production backing; Google Cloud is architecture-level ecosystem familiarity. The service map covers the managed building blocks most often expected in US cloud roles.
+Only clouds with production backing are listed.
 
-- **AWS — production exposure:** PPC Entourage (managed services not disclosed). Architecture mapping: EC2, ECS/EKS/ECR, Lambda, API Gateway, S3, RDS/Aurora, DynamoDB, SQS/SNS/EventBridge, VPC, IAM/Secrets Manager, CloudFront/Route 53, CloudWatch, Bedrock/SageMaker, CloudFormation
-- **Microsoft Azure — production:** Azure OpenAI on Empire of Bloom AI Operations Assistant. Ecosystem mapping: AKS/ACR, Container Apps/App Service, Functions/API Management, Blob Storage, Azure SQL/Cosmos DB, Service Bus/Event Hubs, Key Vault, Entra ID, VNet, Front Door, Azure Monitor/Application Insights, Azure OpenAI/AI Foundry/AI Search, Bicep
-- **Google Cloud (GCP) — architecture familiarity:** GKE/Artifact Registry, Cloud Run, Compute Engine, Cloud Functions/API Gateway, Cloud Storage, Cloud SQL/Firestore, Pub/Sub, BigQuery, Vertex AI, VPC, IAM/Secret Manager, Cloud CDN/DNS, Cloud Monitoring
+- **AWS — production exposure:** PPC Entourage (managed services not disclosed)
+- **Microsoft Azure — production:** Azure OpenAI on Empire of Bloom AI Operations Assistant
 - **Cross-cloud foundation:** Terraform/IaC; production-backed Docker, Kubernetes, Cloudflare Tunnel/Workers, GitLab CI, GitHub Actions, OpenTelemetry, Prometheus/Grafana; portable IAM, networking, secrets, observability, and CI/CD patterns
 
 ## Primary
@@ -66,12 +65,12 @@ Regular production use, ship features end-to-end.
 - **GitHub Actions** · since 2022 · Xnata (mirror sync), itprodavets sites
 - **Serilog** · since 2020 · Xnata, tea.community, tea.express, KPMG
 - **OpenTelemetry** · since 2023 · Xnata, tea.community, tea.express
+- **Python (3)** · since 2023 · AI tooling, automation scripts
 
 ## Familiar
 
 Occasional or past use — can ramp up quickly.
 
-- **Python (3)** · since 2023 · AI tooling, automation scripts
 - **C / C++ (11 / 17)** · since 2020 · Empire of Bloom firmware
 - **FreeRTOS** · since 2022 · Empire of Bloom embedded firmware
 - **Modbus** · since 2022 · Empire of Bloom, Production Line Monitor
