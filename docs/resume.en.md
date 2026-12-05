@@ -16,25 +16,23 @@ I build commerce platforms and AI tools for business operations. I have 15+ year
 
 #### Lead Forward Deployed AI Engineer | Sep 2024 – Present
 
-- **Empire of Bloom:** Built the fleet diagnostics assistant. It uses RAG for documentation and maintenance logs and queries the affected container's telemetry as structured data. It gives operators an explanation with sources and a draft incident report to review. [AI assistant case](./projects.en.md#empire-of-bloom-ai-design)
+- **Empire of Bloom (2025):** Built two AI agents for grow-container operators in six months. One turns a growing hypothesis such as "extend the light day by 20%" into device settings that run only after operator confirmation and within hard limits. The other explains failures from documentation, maintenance logs and telemetry and drafts an incident report. Device commands reach containers over unstable mobile links through MQTT and on-board Modbus RS-485 clients. I tested the agents against a dataset of field failures and piloted them on experimental containers. [AI agents case](./projects.en.md#empire-of-bloom-ai-agents)
 - **eCommerce:** In an established marketing team, I linked incoming customer inquiries to the AI assistant's records. The business could see what shoppers asked and compare all incoming inquiries with those handled by the assistant. [Inquiry analytics case](./projects.en.md#gz-dkh-ecommerce)
 
-**Stack:** C#, .NET, Semantic Kernel, Azure OpenAI, Qdrant, PostgreSQL, TimescaleDB, gRPC
+**Stack:** C#, .NET, Semantic Kernel, Azure OpenAI, open-weight models, Qdrant, PostgreSQL, MQTT, Modbus, Kubernetes
 
 #### Technical Lead | Sep 2023 – Sep 2024
 
-- **Empire of Bloom:** Led the engineering team and defined the boundary between the Go fleet tracking backend and the .NET diagnostics service for containers running FreeRTOS. The Go backend collected telemetry and supported route views and reporting. I put remote diagnostics, critical failure alerts and over-the-air firmware updates in the dedicated .NET service. [Technical Lead case](./projects.en.md#empire-of-bloom-technical-lead)
-
-**Stack:** C#, Go, FreeRTOS (C/C++), MQTT, Modbus, PostgreSQL, TimescaleDB, Prometheus/Grafana
+- **eCommerce:** Extended the platform's integrations with other marketplaces and social networks for product advertising.
 
 #### Senior Full-Stack Engineer | Sep 2019 – Sep 2023
 
 - **Production Line Monitor** (2019–2020): Developed monitoring features that showed equipment effectiveness, downtime and production yield in real time.
 - **Dealer Portal** (2020–2021): Developed an ERP-connected portal where dealers could place orders, track shipments and access marketing materials.
 - **Marketing Campaign Manager** (2021–2022): Worked on a platform that let marketers plan campaigns, segment audiences and track conversions in real time.
-- **Empire of Bloom** (from 2022): Built the Go fleet tracking backend for real-time container telemetry. Operators used it to view routes and generate fleet reports.
+- **Empire of Bloom** (2022–2023): Built the Go fleet tracking backend for real-time container telemetry, which operators used for route views and fleet reports. Led the team on a dedicated .NET service for remote diagnostics, critical failure alerts and over-the-air firmware updates for containers running FreeRTOS. [Architecture case](./projects.en.md#empire-of-bloom-technical-lead)
 
-**Stack:** C#, .NET, Go, PostgreSQL, TimescaleDB, RabbitMQ, MQTT, Vue
+**Stack:** C#, .NET, Go, FreeRTOS (C/C++), PostgreSQL, TimescaleDB, RabbitMQ, MQTT, Vue, Prometheus/Grafana
 
 ---
 

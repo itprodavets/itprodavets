@@ -139,28 +139,41 @@ Forward Deployed engineering for enterprise clients across IoT, e-commerce, mark
 
 <a id="empire-of-bloom"></a>
 
-### Empire of Bloom — Smart Container Platform (2022 – present)
+### Empire of Bloom — Smart Grow Containers (2022 – 2025)
 
-[Empire of Bloom](https://www.empireofbloom.com/) is an IoT platform for tracking and operating smart containers, delivered for a cloud and IoT platform partner. My work progressed from writing the fleet tracking backend to leading engineering for remote diagnostics and building the operator's AI assistant.
+[Empire of Bloom](https://www.empireofbloom.com/) builds smart containers for growing plants, delivered for a cloud and IoT platform partner. I built the fleet tracking backend and the diagnostics service in 2022–2023. The project was then paused, and in 2025 I returned to build AI agents for the operators.
 
-- **Fleet Tracking Platform · Senior Full-Stack Engineer.** I built the Go backend that collected and stored real-time container telemetry, including GPS, temperature, humidity and door status. Operators used the platform to view routes and generate fleet reports. Stack — Go, PostgreSQL, TimescaleDB, MQTT, RabbitMQ, gRPC, Docker, Kubernetes, TypeScript, Vue 3, Leaflet.js.
-- **Container Diagnostics Service · Technical Lead.** I led the engineering team and owned the architecture connecting FreeRTOS firmware, backend services and fleet telemetry. We shipped remote diagnostics, critical failure alerts and over-the-air firmware updates so operators could manage containers in the field. Stack — C#, .NET 9, FreeRTOS (C/C++), gRPC, SignalR, PostgreSQL, Redis, RabbitMQ, Docker, Prometheus, Grafana.
-- **AI Operations Assistant · Lead Forward Deployed AI Engineer.** I built an assistant that gives operators an explanation with source links and an incident report draft they can review and edit. Stack — C#, .NET 9, Semantic Kernel, Azure OpenAI, Qdrant, PostgreSQL, gRPC, REST API, Redis, RabbitMQ, Docker, TypeScript, React, Next.js.
+- **Fleet Tracking Platform · Senior Full-Stack Engineer (2022–2023).** I built the Go backend that collected and stored real-time container telemetry, including GPS, temperature, humidity and door status. Operators used the platform to view routes and generate fleet reports. Stack — Go, PostgreSQL, TimescaleDB, MQTT, RabbitMQ, gRPC, Docker, Kubernetes, TypeScript, Vue 3, Leaflet.js.
+- **Container Diagnostics Service · Senior Full-Stack Engineer (2022–2023).** I led the engineering team and owned the architecture connecting FreeRTOS firmware, backend services and fleet telemetry. We shipped remote diagnostics, critical failure alerts and over-the-air firmware updates so operators could manage containers in the field. Stack — C#, .NET, FreeRTOS (C/C++), gRPC, SignalR, PostgreSQL, Redis, RabbitMQ, Docker, Prometheus, Grafana.
+- **AI agents · Lead Forward Deployed AI Engineer (2025).** Two agents for operators: one turns growing hypotheses into device settings, the other diagnoses failures and drafts incident reports. Stack — C#, .NET, Semantic Kernel, Azure OpenAI, locally hosted open-weight models, Qdrant, PostgreSQL, MQTT, Modbus RS-485, Kubernetes, gRPC, Redis, RabbitMQ, TypeScript, React, Next.js.
 
 <a id="empire-of-bloom-technical-lead"></a>
 
-#### Technical Lead decision — a dedicated service for remote diagnostics and OTA
+#### Architecture decision — a dedicated service for remote diagnostics and OTA
 
 The Go fleet tracking backend already collected telemetry from the FreeRTOS devices and used it to show routes and produce fleet reports. We also needed to let operators respond to container failures remotely.
 
-As Technical Lead, I kept telemetry collection and reporting in the Go backend and put remote diagnostics, critical failure alerts and over-the-air firmware updates in a dedicated .NET service. I led the team through the release. Operators could continue tracking the fleet and use the diagnostics service to investigate failures and update firmware in the field.
+I kept telemetry collection and reporting in the Go backend and put remote diagnostics, critical failure alerts and over-the-air firmware updates in a dedicated .NET service. I led the team through the release. Operators could continue tracking the fleet and use the diagnostics service to investigate failures and update firmware in the field.
+
+<a id="empire-of-bloom-ai-agents"></a>
+
+#### AI agents for grow-container operators (2025)
+
+**Problem.** Operators configured each device in a container by hand: lighting, watering and climate. Applying a new growing regime took a long time, and testing an idea such as extending the light day by 20% meant reconfiguring every device. The client wanted to try regimes faster through an agent. We proposed the solution in late 2024, and I built it over six months in 2025.
+
+**Growing-regime agent.** An operator describes a hypothesis. The agent draws on a plant growth dataset collected by the client's specialists, operations documentation (PDF, wiki and tickets) and the container's current state, and proposes device settings. Changes run only after the operator confirms them, and hard limits block critical values, such as filling more water than a tank holds.
 
 <a id="empire-of-bloom-ai-design"></a>
 
-#### AI assistant — separate retrieval from telemetry queries
+**Diagnostics agent.** The agent uses RAG to find relevant passages in operations documentation and maintenance logs. It queries the affected container's readings directly and passes them to the model as structured data. Operators get an explanation with source links and a draft incident report to review.
 
-I decided how the assistant would get each type of evidence. I used RAG to find relevant passages in operations documentation and maintenance logs. For telemetry, I queried the affected container directly and passed the readings to the model as structured data. The two paths let the assistant explain a failure using the readings for that container alongside the relevant maintenance and operating context.
+**Architecture.** Semantic Kernel orchestrates Azure OpenAI and locally hosted open-weight models. A scheduled job extracts text from the documents, splits it into passages, embeds them and updates Qdrant. Container state comes from PostgreSQL. The services run on Kubernetes on the company's own infrastructure. I built them myself and consulted the internal team that had launched assistants on other projects.
 
+**Device control over mobile networks.** Containers connect over mobile networks with unstable coverage. After trying several device options, I settled on an on-board MQTT client that converts commands to Modbus over RS-485 to drive the devices. The MQTT broker receives device data and syncs it to the database.
+
+**Testing.** I built a dataset of device and connectivity failures from issues we hit while refining the containers and from incident reports provided by the client, and tested the agents against it. Specialists with agronomy training tested the agents' answers.
+
+**Status.** The agents were piloted on experimental containers at the client's test site, where operators could control devices through the assistant. The client did not share crop results. After the pilot I returned to the e-commerce project.
 
 <a id="gz-dkh-ecommerce"></a>
 
