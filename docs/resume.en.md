@@ -23,7 +23,7 @@ I'm a hands-on engineer with 15+ years in enterprise software and 6+ years embed
 - **eCommerce · Marketing platform:** Added chat and voice input for building audiences, moved segments to a dedicated service with incremental updates, and added email verification for lead capture. [Marketing platform case](./projects.en.md#gz-dkh-marketing-platform)
 - **Empire of Bloom (2025):** Built and piloted two agents on experimental grow containers. One proposes device settings and applies them only after operator approval and within hard limits. The other explains failures and drafts incident reports. [AI agents case](./projects.en.md#empire-of-bloom-ai-agents)
 
-**Stack:** C#, .NET 10, Python, Semantic Kernel, Azure OpenAI, Claude API, open-weight LLMs, Qdrant, ClickHouse, MQTT, Kubernetes
+**Stack:** C#, .NET 10, Python, Semantic Kernel, Azure OpenAI, open-weight LLMs, Qdrant, ClickHouse, MQTT, Kubernetes
 
 #### Technical Lead | Sep 2023 – Sep 2024
 

@@ -23,7 +23,7 @@ Hands-on инженер с 15+ годами в корпоративной раз
 - **eCommerce · Маркетинговая платформа:** Добавил чат и голосовой ввод для построения аудиторий, вынес сегменты в отдельный сервис с инкрементальным пересчётом и добавил проверку email при сборе лидов. [Кейс маркетинговой платформы](./projects.ru.md#gz-dkh-marketing-platform)
 - **Empire of Bloom (2025):** Разработал двух агентов и провёл пилот на экспериментальных контейнерах. Первый предлагает настройки устройств и применяет их после подтверждения оператора в заданных пределах. Второй объясняет сбои и готовит черновик отчёта. [Кейс AI-агентов](./projects.ru.md#empire-of-bloom-ai-agents)
 
-**Стек:** C#, .NET 10, Python, Semantic Kernel, Azure OpenAI, Claude API, open-weight LLM, Qdrant, ClickHouse, MQTT, Kubernetes
+**Стек:** C#, .NET 10, Python, Semantic Kernel, Azure OpenAI, open-weight LLM, Qdrant, ClickHouse, MQTT, Kubernetes
 
 #### Technical Lead | Сен 2023 – Сен 2024
 

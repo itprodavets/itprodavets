@@ -112,7 +112,7 @@ window.renderSection = async function (resumeKey, lang, sections) {
    browser cache — bump it together with the ?v= on index.html's script/style
    tags on every content deploy. */
 const RAW_BASE = '';
-const ASSET_VERSION = '87';
+const ASSET_VERSION = '88';
 const GITHUB_BASE = 'https://github.com/itprodavets/itprodavets/blob/main/docs/';
 
 /* ===== DOM Helpers ===== */
@@ -457,7 +457,9 @@ function enhanceContent(container) {
       'primary': 'tier-primary',
       'working': 'tier-working',
       'familiar': 'tier-familiar',
-      'legacy': 'tier-legacy'
+      'legacy': 'tier-legacy',
+      'pilot and test work': 'tier-familiar',
+      'пилоты и тестирование': 'tier-familiar'
     };
 
     // Walk H2s — each H2 starts a tier. Following content until next H2 belongs to it.

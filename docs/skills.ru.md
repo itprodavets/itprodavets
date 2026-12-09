@@ -4,7 +4,7 @@
 
 ## Облачные платформы и сервисы
 
-Указаны только облака, подтверждённые production-проектами.
+Указаны только облака, которые я использовал в production или в пилоте у клиента.
 
 - **AWS — production exposure:** PPC Entourage (EC2, RDS, Lambda, S3); RDS в маркетинговой платформе eCommerce
 - **Microsoft Azure — пилот:** Azure OpenAI в AI-агентах Empire of Bloom
@@ -73,6 +73,7 @@
 ## Пилоты и тестирование
 
 - **Azure OpenAI / Semantic Kernel** · пилот AI-агентов Empire of Bloom
+- **OpenEvals / Langfuse** · оценка семантического поиска и AssistantService в Xnata
 - **Avalonia / ESC/POS / ZPL** · операционные приложения и печать в разработке в Xnata
 
 ## Familiar

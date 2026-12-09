@@ -4,7 +4,7 @@ Stack organized by how I use it today — not by self-rated proficiency. **"Sinc
 
 ## Cloud Platforms & Services
 
-Only clouds with production backing are listed.
+Only clouds I have used in production or in a client pilot are listed.
 
 - **AWS — production exposure:** PPC Entourage (EC2, RDS, Lambda, S3); RDS on the eCommerce marketing platform
 - **Microsoft Azure — pilot:** Azure OpenAI in the Empire of Bloom AI agents
@@ -73,6 +73,7 @@ Regular production use, ship features end-to-end.
 ## Pilot and test work
 
 - **Azure OpenAI / Semantic Kernel** · Empire of Bloom operator agents pilot
+- **OpenEvals / Langfuse** · Xnata semantic search and AssistantService evaluation
 - **Avalonia / ESC/POS / ZPL** · Xnata staff apps and printing in development
 
 ## Familiar
