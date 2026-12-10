@@ -4,7 +4,7 @@
 
 **Senior Forward Deployed AI Engineer**
 
-I'm a hands-on engineer with 15+ years in enterprise software and 6+ years embedded in client teams. At GZ DKH, I built analytics for a marketplace's AI assistant and piloted two agents for grow-container operators. As Xnata's founder and sole engineer, I built a multi-tenant commerce platform and its MCP gateway.
+I'm a hands-on engineer with 15+ years in enterprise software and 6+ years embedded in client teams. Since 2019, I've worked on a cross-border marketplace at GZ DKH. I started on the catalog, led sales channel integrations, and now develop the marketing platform and analytics for its AI assistant. I piloted two AI agents for Empire of Bloom's grow-container operators. As Xnata's founder and sole engineer, I built its multi-tenant commerce platform and MCP gateway.
 
 Currently building Xnata ([xnata.com](https://xnata.com)) — a multi-tenant commerce/content platform with backend services, gateways, UIs, workers and plugins, Shopify-style Liquid themes-as-code, MCP/RAG/search, staff operations apps, and live tea storefronts: [tea.community](https://tea.community) as a tea wiki and [tea.express](https://tea.express) as a China-local store shipping worldwide.
 

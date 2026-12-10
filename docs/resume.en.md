@@ -1,6 +1,6 @@
 # Denis Kharchenko — Senior Forward Deployed AI Engineer
 
-I'm a hands-on engineer with 15+ years in enterprise software and 6+ years embedded in client teams. At GZ DKH, I built analytics for a marketplace's AI assistant and piloted two agents for grow-container operators. As Xnata's founder and sole engineer, I built a multi-tenant commerce platform and its MCP gateway.
+I'm a hands-on engineer with 15+ years in enterprise software and 6+ years embedded in client teams. Since 2019, I've worked on a cross-border marketplace at GZ DKH. I started on the catalog, led sales channel integrations, and now develop the marketing platform and analytics for its AI assistant. I piloted two AI agents for Empire of Bloom's grow-container operators. As Xnata's founder and sole engineer, I built its multi-tenant commerce platform and MCP gateway.
 
 [itprodavets@gmail.com](mailto:itprodavets@gmail.com) · [WhatsApp](https://wa.me/85291534925) · [LinkedIn](https://www.linkedin.com/in/denis-kharchenko-dotnet-golang-ai/) · [GitHub](https://github.com/itprodavets) · [Telegram](https://t.me/itprodavets) · [Reddit](https://www.reddit.com/user/itprodavets/)
 
@@ -21,6 +21,7 @@ I'm a hands-on engineer with 15+ years in enterprise software and 6+ years embed
 
 - **eCommerce · AI assistant:** Linked incoming shopper inquiries to their processing records in ClickHouse. Web reports let marketing and management see what shoppers asked and which inquiries the local model handled. [Assistant case](./projects.en.md#gz-dkh-ecommerce-assistant)
 - **eCommerce · Marketing platform:** Added chat and voice input for building audiences, moved segments to a dedicated service with incremental updates, and added email verification for lead capture. [Marketing platform case](./projects.en.md#gz-dkh-marketing-platform)
+- **eCommerce · Email delivery reliability:** Set up automatic failover from SendGrid to Resend and sender-domain health checks.
 - **Empire of Bloom (2025):** Built and piloted two agents on experimental grow containers. One proposes device settings and applies them only after operator approval and within hard limits. The other explains failures and drafts incident reports. [AI agents case](./projects.en.md#empire-of-bloom-ai-agents)
 
 **Stack:** C#, .NET 10, Python, Semantic Kernel, Azure OpenAI, open-weight LLMs, Qdrant, ClickHouse, MQTT, Kubernetes
@@ -49,6 +50,7 @@ I'm a hands-on engineer with 15+ years in enterprise software and 6+ years embed
 
 - **Product and paid pilots:** Built the platform as its sole engineer. Two paid B2B pilots cover tea and textiles/tailoring. The [tea.community](https://tea.community) wiki and [tea.express](https://tea.express) store run on the same Liquid engine.
 - **AI access:** Built an MCP gateway for catalog, storefront, order and search tools, scoped to the caller's permissions and tenant data. I use it to fill catalogs and set up storefronts. Buyer chat is in testing.
+- **AI evaluation:** Used OpenEvals to evaluate catalog search relevance and `AssistantService` responses. Inspected traces in Langfuse to investigate responses. [Evaluation case](./projects.en.md#xnata-ai-evaluation)
 - **Storefront engine:** Optimized the C# Liquid engine's data queries, including removing redundant product calls, and made theme saves conflict-safe with revision checks in .NET/PostgreSQL and a conflict dialog in React. [Performance case](./projects.en.md#xnata-storefront-performance) · [Editor case](./projects.en.md#xnata-storefront-editor)
 - **AI-assisted delivery:** Codex across repositories with versioned rules and hooks, agent orchestration in Python and the Claude API, and GitLab CI checks before merge. [Codex workflow](./projects.en.md#xnata-codex-workflow)
 - **AI search discovery:** Fixed crawler access on the tea sites. Their pages are indexed, and I track citations in AI answers separately. [Case study](./projects.en.md#xnata-tea-ai-search)

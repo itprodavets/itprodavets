@@ -1146,11 +1146,13 @@ body {
   .resume-content hr { margin: 8pt 0; border: none; border-top: 1px solid #ccc; }
 
   /* Keep the full résumé compact while preserving the project and skills print layouts. */
-  .resume-content:has(.resume-header) { font-size: 9.3pt; line-height: 1.21; }
-  .resume-content:has(.resume-header) :is(p, ul, ol) { margin-bottom: 2.5pt; }
+  .resume-content:has(.resume-header) { font-size: 9.3pt; line-height: 1.18; }
+  .resume-content:has(.resume-header) :is(p, ul, ol) { margin-bottom: 2pt; }
+  .resume-content:has(.resume-header) li { margin-bottom: 0.7pt; }
   .resume-content:has(.resume-header) h2 { margin: 5pt 0 2.5pt; }
   .resume-content:has(.resume-header) h3 { margin-top: 4pt; }
-  .resume-content:has(.resume-header) .job-subrole { margin-top: 3pt; }
+  .resume-content:has(.resume-header) .job-subrole { margin-top: 2.5pt; }
+  .resume-content:has(.resume-header) .detailed-projects { padding-block: 1pt; }
   .resume-content:has(.resume-header) hr { margin: 2.5pt 0; }
 
   /* Appendix: Projects + Skills sections appended to job-resume PDFs by

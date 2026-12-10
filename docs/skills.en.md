@@ -39,7 +39,7 @@ Regular production use, ship features end-to-end.
 - **TanStack Query / React Hook Form / Zod** · since 2024 · Xnata Admin Web UI and Storefront Web UI
 - **Lexical rich text / Monaco Editor** · since 2025 · Xnata storefront editor and notification/template tooling
 - **Playwright / Vitest / Jest** · since 2023 · Xnata UI test stack, tea.community, tea.express, itprodavets site
-- **Go (1.18 → 1.24)** · since 2022 · Empire of Bloom Fleet Tracking Platform
+- **Go** · 2022–2023 · Empire of Bloom Fleet Tracking Platform
 - **Redis** · since 2021 · Xnata session + caching, tea.community, tea.express
 - **MongoDB (3 → 7)** · since 2022 · Xnata, GZ DKH client engagements
 - **ClickHouse** · since 2023 · Xnata analytics worker, eCommerce AI assistant analytics, eCommerce marketing platform
