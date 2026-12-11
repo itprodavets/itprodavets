@@ -40,7 +40,7 @@ I founded Xnata and built its multi-tenant commerce and content platform as the 
 
 - **Empire of Bloom** (2022–2023): Built the Go fleet tracking backend for real-time container telemetry and led the team on a separate .NET service for remote diagnostics, failure alerts and over-the-air firmware updates. [Architecture case](./projects.en.md#empire-of-bloom-technical-lead)
 - **eCommerce catalog** (from 2019): Added SKU variants and bundles. Split packaging into its own service so another team could build a packaging generator on top of it. [Catalog case](./projects.en.md#gz-dkh-ecommerce-catalog)
-- **Telecom / electronics client** (2019–2022): Production-line monitoring, an ERP-connected dealer portal and a campaign planning platform with conversion tracking. [Client projects](./projects.en.md#gz-dkh-telecom-2019-2022)
+- **Telecom / electronics client** (2019–2022): Production-line monitoring, an ERP-connected dealer portal and a campaign planning platform with conversion tracking.
 
 **Stack:** C#, .NET, Go, FreeRTOS (C/C++), PostgreSQL, TimescaleDB, RabbitMQ, MQTT, Vue, Kubernetes
 
@@ -77,7 +77,7 @@ Investigated slow dashboards and delays in Amazon Ads API sync with Node.js prof
 
 ### Blueberry Consultants Ltd · Contract
 
-*UK software consultancy; short remote contract in a team of 2–4 engineers. [Projects](./projects.en.md#blueberry)*
+*UK software consultancy; short remote contract in a team of 2–4 engineers.*
 
 #### Senior Full-Stack Engineer | Dec 2019 – Feb 2020
 
@@ -122,9 +122,9 @@ Built APIs and web interfaces for national exam results, the TESLA industry even
 
 ### Earlier Experience
 
-- **European Media Group (EMG)** · Full-Stack Engineer · Jul 2013 – Apr 2015 — built Web Expenses in ASP.NET Web Forms for allocating budgets to projects, tasks and requests. Maintained broadcast statistics systems and developed HelpDesk and ITpedia tools. [Projects](./projects.en.md#emg)
-- **DEPO Computers** · Engineer · Mar 2013 – Jun 2013 — optimized T-SQL queries and stored procedures for OLAP cube statistics and internal reporting. [Project](./projects.en.md#earlier-roles)
-- **Himoil LLC** · Software Engineer · Nov 2008 – Feb 2013 — moved from systems administration into development and built HiM, an internal operations app in C#, WinForms and SQL Server. [Project](./projects.en.md#himoil)
+- **European Media Group (EMG)** · Full-Stack Engineer · Jul 2013 – Apr 2015 — built Web Expenses in ASP.NET Web Forms for allocating budgets to projects, tasks and requests. Maintained broadcast statistics systems and developed HelpDesk and ITpedia tools.
+- **DEPO Computers** · Engineer · Mar 2013 – Jun 2013 — optimized T-SQL queries and stored procedures for OLAP cube statistics and internal reporting.
+- **Himoil LLC** · Software Engineer · Nov 2008 – Feb 2013 — moved from systems administration into development and built HiM, an internal operations app in C#, WinForms and SQL Server.
 - **Profit-K LLC** · PC Operator · May 2008 – Nov 2008 — supported the company website and SMS gateway.
 
 ## Education
