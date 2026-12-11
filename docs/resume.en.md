@@ -1,12 +1,16 @@
 # Denis Kharchenko — Senior Forward Deployed AI Engineer
 
-I'm a hands-on engineer with 15+ years in enterprise software and 6+ years embedded in client teams. Since 2019, I've worked on a cross-border marketplace at GZ DKH. I started on the catalog, led sales channel integrations, and now develop the marketing platform and analytics for its AI assistant. I piloted two AI agents for Empire of Bloom's grow-container operators. As Xnata's founder and sole engineer, I built its multi-tenant commerce platform and MCP gateway.
+I'm a hands-on engineer with 15+ years in enterprise software and 6+ years embedded in client teams. I've worked on a cross-border marketplace at GZ DKH since 2019. I started in the catalog, then led integrations with Facebook, Instagram and Shopify and set up scheduled inventory reconciliation. Today I develop the platform the marketing team uses to build audiences and run campaigns. I moved segmentation into a dedicated service with incremental updates, added email validation at lead capture and built ClickHouse reports that link shopper inquiries to AI assistant activity.
+
+On a separate project for Empire of Bloom, I built and piloted two AI agents on experimental grow containers. One proposes device settings and applies them within predefined limits after operator approval. The other uses documentation and telemetry to explain failures and draft incident reports.
+
+I founded Xnata and built its multi-tenant commerce and content platform as the sole engineer. The Tea Community encyclopedia and Tea Express store run on its storefront engine, and two B2B clients use the platform in paid pilots. I built an MCP gateway scoped to the caller's permissions and tenant data, evaluated catalog search and assistant responses with OpenEvals and used Langfuse to inspect traces.
 
 [itprodavets@gmail.com](mailto:itprodavets@gmail.com) · [WhatsApp](https://wa.me/85291534925) · [LinkedIn](https://www.linkedin.com/in/denis-kharchenko-dotnet-golang-ai/) · [GitHub](https://github.com/itprodavets) · [Telegram](https://t.me/itprodavets) · [Reddit](https://www.reddit.com/user/itprodavets/)
 
-- **LLM & agents:** Azure OpenAI, OpenAI, Claude API, Qwen, DeepSeek, Llama, Ollama, Semantic Kernel, MCP
+- **LLM & agents:** Azure OpenAI and Semantic Kernel (client pilot), OpenAI, Claude API, Qwen, DeepSeek, Llama, Ollama, MCP
 - **RAG & data:** Qdrant, PostgreSQL, TimescaleDB, ClickHouse, Redis
-- **Observability:** OpenTelemetry, Prometheus/Grafana
+- **Observability & AI evaluation:** OpenTelemetry, Prometheus/Grafana, OpenEvals, Langfuse
 - **Languages:** C#, Python, TypeScript, Go
 - **Integrations:** REST, gRPC, RabbitMQ, Facebook/Instagram and Shopify APIs, Telnyx, SendGrid, MQTT, Modbus RS-485
 - **Delivery:** Docker, Kubernetes, Terraform, GitLab CI, Vault, AWS, Next.js, React
@@ -35,7 +39,7 @@ I'm a hands-on engineer with 15+ years in enterprise software and 6+ years embed
 #### Senior Full-Stack Engineer | Sep 2019 – Sep 2023
 
 - **Empire of Bloom** (2022–2023): Built the Go fleet tracking backend for real-time container telemetry and led the team on a separate .NET service for remote diagnostics, failure alerts and over-the-air firmware updates. [Architecture case](./projects.en.md#empire-of-bloom-technical-lead)
-- **eCommerce catalog** (from 2019): Added SKU variants and bundles and split packaging into its own service. [Catalog case](./projects.en.md#gz-dkh-ecommerce-catalog)
+- **eCommerce catalog** (from 2019): Added SKU variants and bundles. Split packaging into its own service so another team could build a packaging generator on top of it. [Catalog case](./projects.en.md#gz-dkh-ecommerce-catalog)
 - **Telecom / electronics client** (2019–2022): Production-line monitoring, an ERP-connected dealer portal and a campaign planning platform with conversion tracking. [Client projects](./projects.en.md#gz-dkh-telecom-2019-2022)
 
 **Stack:** C#, .NET, Go, FreeRTOS (C/C++), PostgreSQL, TimescaleDB, RabbitMQ, MQTT, Vue, Kubernetes
@@ -65,9 +69,9 @@ I'm a hands-on engineer with 15+ years in enterprise software and 6+ years embed
 
 #### Software Engineer | Sep 2021 – Dec 2021
 
-Used Node.js profiling, PostgreSQL slow-query logs and CloudWatch to diagnose slow dashboards and lagging Amazon API sync. In a two-person team, added caching, batched API calls, cut React re-renders and downsized AWS instances.
+Investigated slow dashboards and delays in Amazon Ads API sync with Node.js profiling, PostgreSQL slow-query logs and CloudWatch metrics. Our two-person team added caching and batched Amazon API calls, cut unnecessary React re-renders and downsized AWS instances.
 
-**Stack:** React, Node.js, PostgreSQL, AWS (EC2, RDS, Lambda, S3)
+**Stack:** React, Node.js, PostgreSQL, AWS (EC2, RDS, Lambda, S3, CloudWatch)
 
 ---
 
@@ -90,11 +94,11 @@ Used Node.js profiling, PostgreSQL slow-query logs and CloudWatch to diagnose sl
 
 #### Technical Lead | May 2018 – Sep 2019
 
-Led Smart Tax Solution development and code reviews, and migrated the codebase from .NET Framework to .NET Core.
+Led development of Smart Tax Solution, a tax reporting and compliance platform. I owned the architecture, reviewed code and migrated the codebase from .NET Framework to .NET Core.
 
 #### Senior Full-Stack Engineer | May 2017 – May 2018
 
-Designed workflows and REST/OData APIs for the BEPS Automation Tool, which automated tax notifications and reporting.
+Designed workflows and REST/OData APIs for the BEPS Automation Tool. The service automated tax notifications and reporting for BEPS compliance.
 
 **Stack:** C#, .NET, ASP.NET Web API, OData, MS SQL, Angular, TypeScript
 
@@ -106,11 +110,11 @@ Designed workflows and REST/OData APIs for the BEPS Automation Tool, which autom
 
 #### Technical Lead | Apr 2016 – Apr 2017
 
-Led data architecture, APIs and D3.js dashboards for the Ministry of Health blood donation system and a government indicators dashboard.
+Led data architecture, API design and analytics for the Ministry of Health's blood donation system. On a separate project, I built interactive D3.js dashboards for national indicators.
 
 #### Senior Full-Stack Engineer | Apr 2015 – Apr 2016
 
-Built APIs and portals for national exam processing, industry events and the energy balancing market, including CryptoPro digital signatures.
+Built APIs and web interfaces for national exam results, the TESLA industry events portal and two systems for the energy balancing market. I integrated CryptoPro digital signatures into the energy market portal.
 
 **Stack:** C#, .NET Framework, ASP.NET Web API, MSSQL, AngularJS, D3.js
 
@@ -118,10 +122,10 @@ Built APIs and portals for national exam processing, industry events and the ene
 
 ### Earlier Experience
 
-- **European Media Group** · Full-Stack Engineer · Jul 2013 – Apr 2015 — budget planning web app, broadcast statistics and helpdesk tools. [Projects](./projects.en.md#emg)
-- **DEPO Computers** · Engineer · Mar 2013 – Jun 2013 — T-SQL and OLAP reporting.
-- **Himoil LLC** · Software Engineer · Nov 2008 – Feb 2013 — moved from systems administration into development and built an internal automation system. [Projects](./projects.en.md#himoil)
-- **Profit-K LLC** · PC Operator · May 2008 – Nov 2008 — website and SMS gateway support.
+- **European Media Group (EMG)** · Full-Stack Engineer · Jul 2013 – Apr 2015 — built Web Expenses in ASP.NET Web Forms for allocating budgets to projects, tasks and requests. Maintained broadcast statistics systems and developed HelpDesk and ITpedia tools. [Projects](./projects.en.md#emg)
+- **DEPO Computers** · Engineer · Mar 2013 – Jun 2013 — optimized T-SQL queries and stored procedures for OLAP cube statistics and internal reporting. [Project](./projects.en.md#earlier-roles)
+- **Himoil LLC** · Software Engineer · Nov 2008 – Feb 2013 — moved from systems administration into development and built HiM, an internal operations app in C#, WinForms and SQL Server. [Project](./projects.en.md#himoil)
+- **Profit-K LLC** · PC Operator · May 2008 – Nov 2008 — supported the company website and SMS gateway.
 
 ## Education
 

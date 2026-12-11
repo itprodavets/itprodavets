@@ -78,14 +78,14 @@ I am running a pilot to get web-grounded AI answers to link to specific Tea Comm
 ### Smart Tax Solution
 - Role: Technical Lead
 - Period: May 2018 – September 2019
-- Description: Led development of a web service for tax workflows and compliance, owned its architecture and ran code reviews. Migrated the codebase from .NET Framework to .NET Core.
+- Description: Led development of a tax reporting and compliance platform. I owned the architecture, reviewed code and migrated the codebase from .NET Framework to .NET Core.
 - Technologies: C#, .NET Core, ASP.NET, Web API, EF Core, LINQ, OData, CQRS, DDD, MS SQL, TypeScript, AngularJS, Angular 8, D3.js, Material Design, DevExpress
 
 
 ### BEPS Automation Tool
 - Role: Senior Full-Stack Engineer
 - Period: May 2017 – May 2018
-- Description: Designed workflows and API contracts for a service that automated tax notifications and reporting under BEPS (Base Erosion and Profit Shifting) requirements.
+- Description: Designed workflows and REST/OData APIs. The service automated tax notifications and reporting for BEPS (Base Erosion and Profit Shifting) compliance.
 - Technologies: C#, .NET Framework, ASP.NET, Web API, EF, LINQ, OData, CQRS, DDD, MS SQL, TypeScript, AngularJS, Angular, D3.js, Material Design, DevExpress
 
 
@@ -98,7 +98,7 @@ I am running a pilot to get web-grounded AI answers to link to specific Tea Comm
 ### Blood Donation Regulatory Data System
 - Role: Team Lead
 - Period: May 2016 – April 2017
-- Description: Information analysis and regulatory reference data management system for Russian blood donation services (Ministry of Health). Team Lead — designed data architecture, built REST API and analytical dashboards, managed regulatory compliance integration.
+- Description: Led work on a regulatory reference data and analytics system for the Ministry of Health's blood donation services. I designed the data architecture, built REST APIs and analytics dashboards and coordinated integration with regulatory reporting workflows.
 - Technologies: C#, .NET Framework, ASP.NET Web API, EF, LINQ, MS SQL, jQuery, Bootstrap, Telerik, DevExpress, TeamCity, SVN, IIS
 
 
@@ -211,7 +211,9 @@ I kept telemetry collection and reporting in the Go backend and put remote diagn
 
 ### eCommerce — cross-border marketplace (2019 – present)
 
-A cross-border marketplace. I have worked on it since joining GZ DKH, moving between teams: catalog, channel integrations and the marketing department.
+I've worked across three teams on this marketplace since joining GZ DKH. In the catalog, I added SKU variants and bundles and moved packaging into a dedicated service. I then led integrations with Facebook, Instagram and Shopify. I designed a shared catalog model and channel adapters, queued requests in RabbitMQ to respect API limits and set up scheduled inventory reconciliation.
+
+In the existing marketing department, I moved segmentation into a dedicated service with incremental updates, added email validation at lead capture and set up automatic failover from SendGrid to Resend. I linked shopper inquiries to their processing records in ClickHouse. The web reports show marketing and management what shoppers asked and which inquiries the local model handled.
 
 <a id="gz-dkh-ecommerce-catalog"></a>
 
@@ -324,13 +326,13 @@ Short-term contract (UK software consultancy) alongside primary employment — f
 
 ## PPC Entourage — Amazon advertising optimization (September 2021 – December 2021)
 
-Short-term contract alongside primary employment — performance-focused engineering on a SaaS platform for Amazon PPC optimization.
+Short-term contract alongside my main role. Worked on performance for a SaaS platform used by Amazon sellers.
 
 ### PPC Entourage — Amazon Ads & Seller API Platform
 - Role: Software Engineer (Contract)
 - Period: September 2021 – December 2021
-- Description: Our two-person team took over slow dashboards, lagging Amazon Ads API sync, slow PostgreSQL queries and high AWS costs. We found the causes through Node.js profiling, PostgreSQL slow-query logs, CloudWatch metrics and customer feedback. We added caching, batched requests to the Amazon API, rewrote duplicated modules and optimized the code, cut unnecessary React re-renders and bundle size, and downsized instances.
-- Technologies: React, Node.js, PostgreSQL, AWS (EC2, RDS, Lambda, S3), Amazon Advertising API
+- Description: I investigated slow dashboards and delays in Amazon Ads API sync with Node.js profiling, PostgreSQL slow-query logs, CloudWatch metrics and customer feedback. Our two-person team added caching and batched Amazon API calls, reworked duplicated modules, cut unnecessary React re-renders and bundle size and downsized AWS instances.
+- Technologies: React, Node.js, PostgreSQL, AWS (EC2, RDS, Lambda, S3, CloudWatch), Amazon Advertising API
 
 ---
 
@@ -341,21 +343,21 @@ Short-term contract alongside primary employment — performance-focused enginee
 ### Corporate Budget Planning System (Web Expenses)
 - Role: Full-Stack Developer
 - Period: August 2013 – April 2015
-- Description: Built Web Expenses on ASP.NET Web Forms. Staff could use it to allocate budgets across projects, tasks and employee requests.
+- Description: Built Web Expenses in ASP.NET Web Forms so staff could allocate budgets to projects, tasks and requests.
 - Technologies: C#, .NET Framework, ASP.NET Web Forms, ADO.NET, MS SQL, Transact-SQL, LINQ, JavaScript, jQuery, Bootstrap, TFS, IIS
 
 
 ### Knowledge Base Search Platform (ITpedia)
 - Role: Developer
 - Period: May 2014 – September 2014
-- Description: Knowledge base search system — smart solution lookup based on a curated knowledge base and user's situation definition. Helped internal users find solutions faster.
+- Description: Developed search for an internal knowledge base. Staff could describe a situation and find relevant solutions in the knowledge base.
 - Technologies: C#, .NET Framework, WinForms, Telerik, ADO.NET, MS SQL, Transact-SQL, TFS
 
 
 ### Internal Support & Request Platform (HelpDesk + AddInn)
 - Role: Developer
 - Period: July 2013 – July 2014
-- Description: Internal helpdesk and request-serving system. Ticket management, request workflows, integration with internal directories.
+- Description: Developed internal helpdesk tools for tracking and handling requests, with integration into internal directories.
 - Technologies: C#, .NET Framework, WinForms, Telerik, ADO.NET, MS SQL, Transact-SQL, TFS
 
 
@@ -368,7 +370,7 @@ Short-term contract alongside primary employment — performance-focused enginee
 ### Business Process Automation System
 - Role: Developer
 - Period: January 2010 – February 2013
-- Description: Moved from systems administration into development and built HiM, an internal application that automated business operations using C#, WinForms and SQL Server.
+- Description: Started in systems administration and moved into software development. I designed and built HiM, an internal application that automated business operations using C#, WinForms and SQL Server.
 - Technologies: C#, .NET Framework, WinForms, ADO.NET, MS SQL, Transact-SQL
 
 
@@ -383,6 +385,6 @@ Short-term contract alongside primary employment — performance-focused enginee
 - Role: Engineer
 - Period: March 2013 – June 2013
 
-Optimized stored procedures and T-SQL queries for OLAP cube statistics processing.
+Optimized T-SQL queries and stored procedures for OLAP cube statistics and internal reporting.
 
 * Technologies: Transact-SQL, MS SQL
