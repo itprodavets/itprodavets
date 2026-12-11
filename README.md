@@ -4,74 +4,30 @@
 
 **Senior Forward Deployed AI Engineer**
 
-I'm a hands-on engineer with 15+ years in enterprise software and 6+ years embedded in client teams. Since 2019, I've worked on a cross-border marketplace at GZ DKH. I started on the catalog, led sales channel integrations, and now develop the marketing platform and analytics for its AI assistant. I piloted two AI agents for Empire of Bloom's grow-container operators. As Xnata's founder and sole engineer, I built its multi-tenant commerce platform and MCP gateway.
-
-Currently building Xnata ([xnata.com](https://xnata.com)) — a multi-tenant commerce/content platform with backend services, gateways, UIs, workers and plugins, Shopify-style Liquid themes-as-code, MCP/RAG/search, staff operations apps, and live tea storefronts: [tea.community](https://tea.community) as a tea wiki and [tea.express](https://tea.express) as a China-local store shipping worldwide.
+[Resume (EN)](https://itprodavets.github.io/itprodavets/#/full-resume/en) · [Резюме (RU)](https://itprodavets.github.io/itprodavets/#/full-resume/ru) · [Projects (EN)](https://itprodavets.github.io/itprodavets/#/projects/en) · [Проекты (RU)](https://itprodavets.github.io/itprodavets/#/projects/ru)
 
 [![Email](https://img.shields.io/badge/itprodavets@gmail.com-D14836?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:itprodavets@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/85291534925)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-itprodavets-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/denis-kharchenko-dotnet-golang-ai/)
-[![GitHub](https://img.shields.io/badge/GitHub-itprodavets-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itprodavets)
 [![Telegram](https://img.shields.io/badge/Telegram-itprodavets-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/itprodavets)
 [![Reddit](https://img.shields.io/badge/Reddit-itprodavets-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/itprodavets/)
-[![Resume Site](https://img.shields.io/badge/Resume_Site-0066CC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itprodavets.github.io/itprodavets/)
 
 </div>
 
----
+I have 15+ years in enterprise software, including 6+ years embedded in client teams. At GZ DKH, I work on a cross-border marketplace. I started with its product catalog, led sales channel integrations and now develop the marketing platform and analytics for its AI assistant.
 
-## Tech Stack
+## Selected projects
 
-### Backend
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=google&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+- **[eCommerce](https://itprodavets.github.io/itprodavets/#/projects/en?anchor=gz-dkh-ecommerce).** Added SKU variants and bundles, then led integrations with Facebook, Instagram and Shopify. In the marketing department, I added email validation at lead capture, moved segmentation into a dedicated service and built ClickHouse reports that show which inquiries the local model handled.
+- **[Xnata](https://itprodavets.github.io/itprodavets/#/projects/en?anchor=personal-projects).** As founder and sole engineer, I built the multi-tenant commerce and content platform behind [Tea Community](https://tea.community) and [Tea Express](https://tea.express). I built its MCP gateway with tenant-scoped access, evaluated catalog search and assistant responses with OpenEvals, and inspected traces in Langfuse. I use Codex across repositories with versioned rules and hooks.
+- **[Empire of Bloom](https://itprodavets.github.io/itprodavets/#/projects/en?anchor=empire-of-bloom).** Built the Go fleet telemetry backend and led the team building a separate .NET service for diagnostics and OTA updates. Later I piloted two agents for device settings with operator approval and for incident investigation and reporting.
+- **[PPC Entourage](https://itprodavets.github.io/itprodavets/#/projects/en?anchor=ppc-entourage).** Diagnosed slow dashboards and delayed Amazon Ads API synchronization with Node.js profiling, PostgreSQL logs and CloudWatch. Our two-person team added caching and batching, reduced unnecessary React re-renders and downsized AWS instances.
 
-### Frontend
-![Vue.js](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Liquid](https://img.shields.io/badge/Liquid_Themes-95BF47?style=flat-square&logo=shopify&logoColor=white)
+## Tech stack
 
-### AI / ML
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Semantic Kernel](https://img.shields.io/badge/Semantic_Kernel-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=protocols.io&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=databricks&logoColor=white)
+- **Backend and data** · C#/.NET, Python, Go, Node.js, PostgreSQL, ClickHouse, Redis, RabbitMQ, gRPC
+- **AI and evaluation** · RAG, MCP, Qdrant, OpenEvals, Langfuse, locally hosted models, Codex
+- **Frontend** · TypeScript, React, Next.js, Liquid
+- **Cloud and delivery** · AWS in production, Azure OpenAI and Semantic Kernel in the Empire of Bloom pilot, Docker, Kubernetes, Terraform, GitLab CI, OpenTelemetry
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![TimescaleDB](https://img.shields.io/badge/TimescaleDB-FDB515?style=flat-square&logo=timescale&logoColor=black)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-### Cloud Platforms
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-
-- **Cloud experience:** AWS in production (PPC Entourage and the eCommerce marketing platform), Azure OpenAI in the Empire of Bloom pilot
-
-### DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-
-### Embedded
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-7FC728?style=flat-square&logo=freertos&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+[Full skills (EN)](https://itprodavets.github.io/itprodavets/#/skills/en) · [Все навыки (RU)](https://itprodavets.github.io/itprodavets/#/skills/ru)
